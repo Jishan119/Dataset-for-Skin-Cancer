@@ -1,0 +1,1251 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Balintova, L
+   Blazickova, M
+   Sramkova, M
+AF Balintova, Lucia
+   Blazickova, Michaela
+   Sramkova, Monika
+TI Nanocomposite hydrogels in skin cancer medicine
+SO NEOPLASMA
+LA English
+DT Article
+DE nanotechnology; nanocomposites; cancer; skin melanoma
+ID OXIDE NANOPARTICLES; DELIVERY-SYSTEM; DRUG-DELIVERY; TRANSDERMAL
+   DELIVERY; CUTANEOUS MELANOMA; CONTRAST AGENT; IN-VITRO; DOXORUBICIN;
+   CHITOSAN; THERAPY
+AB Skin cancer is one of the most common malignancies in white populations. The therapy strategy is important in skin cancer treatment, depending on several criteria such as stage, size, and localization. Removal of cancerous tissue following anticancer therapeutic administration is considered as gold standard in skin cancer treatment. However, annually rising drug resistance, local inflammation, and ineffective treatment result in a reduction in the effectiveness of the patient's treatment. Nanotechnology has emerged as a prospective in the field of skin cancer medicine, offering innovative, promising solutions for therapeutic procedures and targeted drug delivery. Different nanomaterials are investigated for their potential in skin cancer treatment. Nanohydrogels as a hybrid material, have gained considerable attention due to their unique biomedical and pharmaceutical properties, such as biocompatibility, high water content, and tunable physicochemical characteristics. The principal problem with common skin melanoma chemotherapy is the strong side effects because therapeutics used for treatment do not distinguish cancer cells from healthy cells. Nanohydrogels, as a new-generation, versatile system with the possession of dual characteristics of hydrogels and nanoparticles have shown great potential in targeted delivery in cancer therapy thanks to the possibility of their various modifications, and by that overcome problems with side effects of treatment. This scientific review provides an analysis of the current state of research on nanohydrogels in skin cancer medicine, highlighting their design principles, synthesis methods, and applications in drug delivery, imaging, and combination therapies.
+C1 [Balintova, Lucia; Blazickova, Michaela; Sramkova, Monika] Slovak Acad Sci, Canc Res Inst, Biomed Res Ctr, Dept Nanobiol, Bratislava, Slovakia.
+C3 Slovak Academy of Sciences; Cancer Research Institute, SAS; Biomedical
+   Research Center, SAS
+RP Balintova, L (corresponding author), Slovak Acad Sci, Canc Res Inst, Biomed Res Ctr, Dept Nanobiol, Bratislava, Slovakia.
+EM lucia.balintova@savba.sk
+RI Sramkova, Monika/E-7805-2018
+FU COST Action [CA21108];  [ENM III/2019/861/TENTACLES];  [VEGA 2/0121/21]
+FX This article was supported by projects: ENM III/2019/861/TENTACLES, COST
+   Action CA21108, and VEGA 2/0121/21.
+CR Abushrida A, 2020, J DRUG DELIV SCI TEC, V55, DOI 10.1016/j.jddst.2019.101460
+   Ahearne M., 2008, Topics in Tissue Engineering, V4, P1
+   Ahmed SA, 2020, ROY SOC OPEN SCI, V7, DOI 10.1098/rsos.200959
+   Ali D, 2015, CELL BIOCHEM BIOPHYS, V71, P1643, DOI 10.1007/s12013-014-0386-6
+   Ali LMA, 2020, LIFE SCI, V245, DOI 10.1016/j.lfs.2020.117361
+   Alvarez-Román R, 2004, J CONTROL RELEASE, V99, P53, DOI 10.1016/j.jconrel.2004.06.015
+   Amatya R, 2022, J PHARM INVEST, V52, P775, DOI 10.1007/s40005-022-00593-9
+   Amatya R, 2021, PHARMACEUTICS, V13, DOI 10.3390/pharmaceutics13060871
+   Anninga B, 2016, ANN SURG ONCOL, V23, P2070, DOI 10.1245/s10434-016-5113-7
+   Appel EA, 2015, NAT COMMUN, V6, DOI 10.1038/ncomms7295
+   Bazylinska U, 2018, J COLLOID INTERF SCI, V522, P163, DOI 10.1016/j.jcis.2018.03.063
+   Behnam MA, 2018, IRAN J BASIC MED SCI, V21, P1133, DOI 10.22038/IJBMS.2018.30284.7304
+   Bertsch P, 2022, ACTA BIOMATER, V138, P124, DOI 10.1016/j.actbio.2021.10.053
+   Bigi A, 2001, BIOMATERIALS, V22, P763, DOI 10.1016/S0142-9612(00)00236-2
+   Boiy A, 2011, J PHOTOCH PHOTOBIO B, V102, P123, DOI 10.1016/j.jphotobiol.2010.09.012
+   Bruschi ML, 2023, PHARMACEUTICS, V15, DOI 10.3390/pharmaceutics15041244
+   Bryce NS, 2013, BIOMATER SCI-UK, V1, P1260, DOI 10.1039/c3bm60120j
+   Burdick JA, 2011, ADV MATER, V23, pH41, DOI 10.1002/adma.201003963
+   Capanema NSV, 2018, CARBOHYD POLYM, V195, P401, DOI 10.1016/j.carbpol.2018.04.105
+   Carvalho SM, 2018, J MOL LIQ, V266, P425, DOI 10.1016/j.molliq.2018.06.085
+   Cazzato G, 2023, DERMATOPATHOL-BASEL, V10, P91, DOI 10.3390/dermatopathology10010013
+   Chakraborty R, 2017, NANOTECHNOLOGY, V28, DOI 10.1088/1361-6528/aa57b0
+   Chaudhuri P, 2010, ACS NANO, V4, P574, DOI 10.1021/nn901465h
+   Clarke P, 2012, AUST FAM PHYSICIAN, V41, P476
+   Contri RV, 2016, INT J PHARMACEUT, V507, P12, DOI 10.1016/j.ijpharm.2016.03.046
+   Dapkute D, 2017, INT J NANOMED, V12, P8129, DOI 10.2147/IJN.S143367
+   Dasari S, 2020, NANOTECHNOL REV, V9, P1500, DOI 10.1515/ntrev-2020-0117
+   Dey R, 2022, BIOMED OPT EXPRESS, V13, P5654, DOI 10.1364/BOE.474334
+   Ding YX, 2020, NANO TODAY, V35, DOI 10.1016/j.nantod.2020.100970
+   Dinnes J, 2018, COCHRANE DB SYST REV, DOI 10.1002/14651858.CD013188
+   Dodero A, 2019, EUR POLYM J, V118, P586, DOI 10.1016/j.eurpolymj.2019.06.028
+   Dong L, 2010, BIOMATERIALS, V31, P6309, DOI 10.1016/j.biomaterials.2010.04.049
+   Eamegdool SS, 2014, BIOMATERIALS, V35, P5549, DOI 10.1016/j.biomaterials.2014.03.061
+   Elgamal M, 2013, INT J ADV COMPUT SC, V4, P287
+   Elsaeed SM, 2012, J APPL POLYM SCI, V124, P1947, DOI 10.1002/app.34912
+   Fagundo E, 2011, ACTAS DERMO-SIFILOGR, V102, P599, DOI 10.1016/j.ad.2011.03.012
+   Ferris LK, 2017, JAMA DERMATOL, V153, P675, DOI 10.1001/jamadermatol.2017.0473
+   Foroutan Z, 2022, CERAM INT, V48, P30441, DOI 10.1016/j.ceramint.2022.06.322
+   Freudenberg U, 2016, ADV MATER, V28, P8861, DOI 10.1002/adma.201601908
+   Galiczynski EM, 2011, DERMATOL CLIN, V29, P297, DOI 10.1016/j.det.2011.01.011
+   Gao WW, 2014, ACS NANO, V8, P2900, DOI 10.1021/nn500110a
+   Gazzi RP, 2020, DRUG DELIV TRANSL RE, V10, P1829, DOI 10.1007/s13346-020-00805-5
+   Gerami P, 2014, J AM ACAD DERMATOL, V71, P237, DOI 10.1016/j.jaad.2014.04.042
+   Gonsalves A, 2021, J MATER CHEM B, V9, P9533, DOI 10.1039/d1tb01934a
+   GRAHAM GF, 2021, Skin Cancer Management, P99
+   Guo H, 2020, FRONT PHARMACOL, V11, DOI 10.3389/fphar.2020.00317
+   Gutierrez FV, 2021, NANOMATERIALS-BASEL, V11, DOI 10.3390/nano11092197
+   Hansen S, 2013, ADV DRUG DELIVER REV, V65, P251, DOI 10.1016/j.addr.2012.04.011
+   Herndon TO, 2004, BMC MED, V2, DOI 10.1186/1741-7015-2-12
+   Hwang YH, 2021, BIOMATER RES, V25, DOI 10.1186/s40824-021-00241-7
+   Jeon M, 2021, ADV MATER, V33, DOI 10.1002/adma.201906539
+   Kalia S, 2019, PHOTODERMATOL PHOTO, V35, P429, DOI 10.1111/phpp.12494
+   Kar A, 2022, Polymeric Micelles for Drug Delivery, P561
+   Katalinic A, 2003, BRIT J DERMATOL, V149, P1200, DOI 10.1111/j.1365-2133.2003.05554.x
+   Kavimandan NJ, 2006, BIOMATERIALS, V27, P3846, DOI 10.1016/j.biomaterials.2006.02.026
+   KEUNG EZ, 2021, Skin Cancer Management, P241
+   Kim YA, 2021, POLYMERS-BASEL, V13, DOI 10.3390/polym13030406
+   Kirwale S, 2019, NANOMEDICINE-UK, V14, P1991, DOI 10.2217/nnm-2018-0397
+   Kutzner H, 2020, J DTSCH DERMATOL GES, V18, P1236, DOI 10.1111/ddg.14233
+   Li TW, 2017, CANCER RES, V77, pE108, DOI 10.1158/0008-5472.CAN-17-0307
+   Liu XS, 2013, ACS NANO, V7, P6244, DOI 10.1021/nn402201w
+   Lombry C, 2000, PHARM RES-DORDR, V17, P32, DOI 10.1023/A:1007510323344
+   Loncaster J, 2009, CLIN ONCOL-UK, V21, P502, DOI 10.1016/j.clon.2009.03.004
+   Louf JF, 2021, SCI ADV, V7, DOI 10.1126/sciadv.abd2711
+   Malvehy J, 2014, BRIT J DERMATOL, V171, P1099, DOI 10.1111/bjd.13121
+   Mattam LB, 2022, CHEMISTRYSELECT, V7, DOI 10.1002/slct.202201765
+   Mi Y, 2019, TECHNOL CANCER RES T, V18, DOI 10.1177/1533033819876918
+   Mosafer J, 2017, COLLOID SURFACE A, V514, P146, DOI 10.1016/j.colsurfa.2016.11.056
+   Movahedi F, 2021, FRONT NANOTECHNOL, V3, DOI 10.3389/fnano.2021.693837
+   Murphy EA, 2011, MOL CANCER THER, V10, P972, DOI 10.1158/1535-7163.MCT-10-0729
+   Nazir S, 2021, ARAB J CHEM, V14, DOI 10.1016/j.arabjc.2021.103120
+   Nicolás P, 2013, ACTA BIOMATER, V9, P4754, DOI 10.1016/j.actbio.2012.09.040
+   Nijhuis AAG, 2019, ANN SURG ONCOL, V26, P1860, DOI 10.1245/s10434-019-07311-0
+   Nirmala JG, 2016, RSC ADV, V6, P82205, DOI 10.1039/c6ra16310f
+   Ognjanovic M, 2019, ACS APPL MATER INTER, V11, P41109, DOI 10.1021/acsami.9b16428
+   Ono K, 2001, SURGERY, V130, P844, DOI 10.1067/msy.2001.117197
+   Parhi R, 2017, ADV PHARM BULL, V7, P515, DOI 10.15171/apb.2017.064
+   Partridge SC, 2015, SCI REP-UK, V5, DOI 10.1038/srep15641
+   Peng MY, 2014, J PHARM SCI-US, V103, P965, DOI 10.1002/jps.23885
+   Petri-Fink A, 2007, IEEE T NANOBIOSCI, V6, P289, DOI 10.1109/TNB.2007.908987
+   Prausnitz MR, 2004, ADV DRUG DELIVER REV, V56, P581, DOI 10.1016/j.addr.2003.10.023
+   Qian QH, 2021, BIOMATERIALS, V265, DOI 10.1016/j.biomaterials.2020.120403
+   Qu J, 2017, ACTA BIOMATER, V58, P168, DOI 10.1016/j.actbio.2017.06.001
+   Rasheed N, 2024, INT J HEALTH SCI-IJH, V18, P1
+   Raviraj V, 2021, CANCER NANOTECHNOL, V12, DOI 10.1186/s12645-021-00079-7
+   Raza F, 2019, BIOMATER SCI-UK, V7, P2023, DOI 10.1039/c9bm00139e
+   Rejinold NS, 2011, ACS APPL MATER INTER, V3, P3654, DOI 10.1021/am200844m
+   Reyes-Habito CM, 2014, J AM ACAD DERMATOL, V71, DOI 10.1016/j.jaad.2014.04.014
+   Salimi F, 2018, ARTIF CELL NANOMED B, V46, P949, DOI 10.1080/21691401.2017.1349777
+   Salimi M, 2020, NANOMATERIALS-BASEL, V10, DOI 10.3390/nano10112310
+   Salloum M, 2008, INT J HYPERTHER, V24, P337, DOI 10.1080/02656730801907937
+   Scodeller P, 2013, NANOSCALE, V5, P9690, DOI 10.1039/c3nr02787b
+   Sghier K, 2024, GELS-BASEL, V10, DOI 10.3390/gels10010045
+   Shaw SK, 2023, J MAGN MAGN MATER, V578, DOI 10.1016/j.jmmm.2023.170817
+   de Toledo LDS, 2018, AAPS PHARMSCITECH, V19, P3258, DOI 10.1208/s12249-018-1163-4
+   Sikdar P, 2021, MATER ADV, V2, P4532, DOI 10.1039/d1ma00193k
+   Singh H, 2018, CAN FAM PHYSICIAN, V64, P654
+   Singh SP, 2018, INT J BIOL MACROMOL, V110, P375, DOI 10.1016/j.ijbiomac.2017.11.163
+   Stabi KL, 2011, ANN PHARMACOTHER, V45, P1571, DOI 10.1345/aph.1Q431
+   Togsverd-Bo K, 2012, LASER MED SCI, V27, P675, DOI 10.1007/s10103-011-0997-8
+   Tupal A, 2016, J MICROENCAPSUL, V33, P372, DOI 10.1080/02652048.2016.1200150
+   Vakayil R, 2021, PROCESS BIOCHEM, V111, P1, DOI 10.1016/j.procbio.2021.08.024
+   Vemulkar T, 2015, APPL PHYS LETT, V107, DOI 10.1063/1.4926336
+   Wadajkar AS, 2012, ACTA BIOMATER, V8, P2996, DOI 10.1016/j.actbio.2012.04.042
+   Wang LF, 2023, COMPUT STRUCT BIOTEC, V21, P2780, DOI 10.1016/j.csbj.2023.04.024
+   WINKELMANN RR, 2021, Skin Cancer Management, P9
+   Wong AD, 2015, PLOS ONE, V10, DOI 10.1371/journal.pone.0123461
+   Wu WYY, 2018, BREAST CANCER RES, V20, DOI 10.1186/s13058-018-1082-z
+   Xing RT, 2016, ADV MATER, V28, P3669, DOI 10.1002/adma.201600284
+   Xu X, 2014, BIOMATERIALS, V35, P3319, DOI 10.1016/j.biomaterials.2013.12.080
+   Yaffe MJ, 2022, CURR ONCOL, V29, P3894, DOI 10.3390/curroncol29060311
+   Yang X, 2022, SMALL, V18, DOI 10.1002/smll.202104368
+   Yathindranath V, 2011, ADV FUNCT MATER, V21, P1457, DOI 10.1002/adfm.201002111
+   Yoon TJ, 2006, SMALL, V2, P209, DOI [10.1002/smll.200500360, 10.1002/511111.200500360]
+   Yoshihisa Y, 2010, EXP DERMATOL, V19, P1000, DOI 10.1111/j.1600-0625.2010.01128.x
+   Zhang D, 2015, ACS APPL MATER INTER, V7, P8176, DOI 10.1021/acsami.5b01027
+   Zhao LL, 2011, INT J PHARMACEUT, V410, P83, DOI 10.1016/j.ijpharm.2011.03.034
+   Zhou ZJ, 2015, ACS APPL MATER INTER, V7, P28286, DOI 10.1021/acsami.5b08422
+   Zvyagin AV, 2008, J BIOMED OPT, V13, DOI 10.1117/1.3041492
+NR 119
+TC 2
+Z9 2
+U1 4
+U2 4
+PU AEPRESS SRO
+PI BRATISLAVA
+PA BAJZOVA 7, BRATISLAVA, 821 08, SLOVAKIA
+SN 0028-2685
+EI 1338-4317
+J9 NEOPLASMA
+JI Neoplasma
+PY 2024
+VL 71
+IS 2
+BP 153
+EP 163
+DI 10.4149/neo_2024_240315N118
+PG 11
+WC Oncology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Oncology
+GA SL6I4
+UT WOS:001234643300008
+PM 38766856
+OA Bronze
+DA 2025-04-02
+ER
+
+PT J
+AU Gao, SJ
+   Decker, RH
+AF Gao, Sarah J.
+   Decker, Roy H.
+TI Contemporary Topics in Radiation Medicine Skin Cancer
+SO HEMATOLOGY-ONCOLOGY CLINICS OF NORTH AMERICA
+LA English
+DT Article
+DE Squamous cell carcinoma; Basal cell carcinoma; Merkel cell carcinoma;
+   Melanoma; Mycosis fungoides; Primary cutaneous B-cell lymphoma
+ID SQUAMOUS-CELL CARCINOMA; TREATMENT-OF-CANCER; PRIMARY CUTANEOUS
+   LYMPHOMAS; ELECTRON-BEAM THERAPY; MYCOSIS-FUNGOIDES; CLINICAL
+   CHARACTERISTICS; SEZARY-SYNDROME; PERINEURAL INVASION; TASK-FORCE; LEG
+   TYPE
+AB Radiation plays an important role in the management of a variety of skin cancers. This article discusses the role of radiation in the treatment of cutaneous squamous cell carcinoma, basal cell carcinoma, Merkel cell carcinoma, cutaneous T-cell lymphoma, and B-cell lymphomas.
+C1 [Gao, Sarah J.; Decker, Roy H.] Yale Univ, Dept Therapeut Radiol, Smilow Canc Ctr, 35 Pk St, New Haven, CT 06510 USA.
+C3 Yale University
+RP Gao, SJ (corresponding author), Yale Univ, Dept Therapeut Radiol, Smilow Canc Ctr, 35 Pk St, New Haven, CT 06510 USA.
+EM sarah.gao@yale.edu
+CR Ahmed I, 2000, BRIT J DERMATOL, V143, P759, DOI 10.1046/j.1365-2133.2000.03772.x
+   Andea AA, 2008, CANCER, V113, P2549, DOI 10.1002/cncr.23874
+   [Anonymous], 2018, AJCC Cancer Staging Manual
+   Apalla Z, 2017, DERMATOLOGY THER, V7, pS5, DOI 10.1007/s13555-016-0165-y
+   Arruda EP, 2012, J SKIN CANCER, V2012, DOI 10.1155/2012/176173
+   Asgari MM, 2014, JAMA DERMATOL, V150, P716, DOI 10.1001/jamadermatol.2013.8116
+   Awad Ramez, 2018, Perm J, V22, P17, DOI 10.7812/TPP/17-181
+   Bhatia S, 2016, JNCI-J NATL CANCER I, V108, DOI 10.1093/jnci/djw042
+   BRESLOW A, 1970, ANN SURG, V172, P902, DOI 10.1097/00000658-197011000-00017
+   COTTER GW, 1983, INT J RADIAT ONCOL, V9, P1477, DOI 10.1016/0360-3016(83)90321-8
+   D'Angelo SP, 2018, JAMA ONCOL, V4, DOI 10.1001/jamaoncol.2018.0077
+   de Coninck EC, 2001, J CLIN ONCOL, V19, P779, DOI 10.1200/JCO.2001.19.3.779
+   Diamandidou E, 1998, BLOOD, V92, P1150, DOI 10.1182/blood.V92.4.1150.416k04_1150_1159
+   Eigentler TK, 2017, J INVEST DERMATOL, V137, P2309, DOI 10.1016/j.jid.2017.06.025
+   Gluck I, 2009, INT J RADIAT ONCOL, V74, P38, DOI 10.1016/j.ijrobp.2008.06.1943
+   Grace L, 2015, CLIN RAD ONCOLOGY, P1556
+   Grange F, 2007, ARCH DERMATOL, V143, P1144, DOI 10.1001/archderm.143.9.1144
+   Grange F, 2014, JAMA DERMATOL, V150, P535, DOI 10.1001/jamadermatol.2013.7452
+   Han A, 2007, CANCER-AM CANCER SOC, V109, P1053, DOI 10.1002/cncr.22509
+   Harrison C, 2011, INT J RADIAT ONCOL, V81, pE651, DOI 10.1016/j.ijrobp.2011.01.023
+   Haymerle G, 2015, EUR ARCH OTO-RHINO-L, V272, P425, DOI 10.1007/s00405-014-2974-x
+   Heath M, 2008, J AM ACAD DERMATOL, V58, P375, DOI 10.1016/j.jaad.2007.11.020
+   Henderson MA, 2015, LANCET ONCOL, V16, P1049, DOI 10.1016/S1470-2045(15)00187-4
+   Hogstrom KR, 2006, PHYS MED BIOL, V51, pR455, DOI 10.1088/0031-9155/51/13/R25
+   Howie J, 2015, CLIN RAD ONCOLOGY, P763
+   Hwang ST, 2008, LANCET, V371, P945, DOI 10.1016/S0140-6736(08)60420-1
+   Jackson JE, 2009, HEAD NECK-J SCI SPEC, V31, P604, DOI 10.1002/hed.20991
+   Jennings Lorraine, 2010, J Clin Aesthet Dermatol, V3, P39
+   Jones GW, 2002, J AM ACAD DERMATOL, V47, P364, DOI 10.1067/mjd.2002.123482
+   Khan L, 2012, RADIOTHER ONCOL, V104, P263, DOI 10.1016/j.radonc.2012.06.013
+   Kim YH, 2007, BLOOD, V110, P479, DOI 10.1182/blood-2006-10-054601
+   Lasithiotakis KG, 2006, CANCER-AM CANCER SOC, V107, P1331, DOI 10.1002/cncr.22126
+   Leiter Ulrike, 2014, Adv Exp Med Biol, V810, P120
+   Leroux-Kozal V, 2015, HUM PATHOL, V46, P443, DOI 10.1016/j.humpath.2014.12.001
+   Liu J, 2017, AUSTRALAS J DERMATOL, V58, P99, DOI 10.1111/ajd.12400
+   Long GV, 2011, J CLIN ONCOL, V29, P1239, DOI 10.1200/JCO.2010.32.4327
+   Manyam BV, 2017, APPL RAD ONCOL, V6, P6
+   MARKS R, 1988, LANCET, V1, P795, DOI 10.1016/s0140-6736(88)91658-3
+   Marsden JR, 2010, BRIT J DERMATOL, V163, P238, DOI [10.1111/j.1365-2133.2010.09883.x, 10.1016/j.bjps.2010.07.006]
+   Neelis KJ, 2009, INT J RADIAT ONCOL, V74, P154, DOI 10.1016/j.ijrobp.2008.06.1918
+   Nehal KS, 2018, NEW ENGL J MED, V379, P363, DOI 10.1056/NEJMra1708701
+   Network N.C.C., 2019, CUT MEL VERS 2 2019
+   Network N.C.C., 2019, MARK CELL CARC VERS
+   Network N.C.C., 2019, BAS CELL SKIN CANC V
+   Network NCC, 2019, SQUAM CELL SKIN CANC
+   Nghiem PT, 2016, NEW ENGL J MED, V374, P2542, DOI 10.1056/NEJMoa1603702
+   Olsen E, 2007, BLOOD, V110, P1713, DOI 10.1182/blood-2007-03-055749
+   Ouhib Z, 2015, BRACHYTHERAPY, V14, P840, DOI 10.1016/j.brachy.2015.06.005
+   Övermark M, 2016, ACTA DERM-VENEREOL, V96, P64, DOI 10.2340/00015555-2175
+   Pekarek Brian, 2011, J Am Col Certif Wound Spec, V3, P60, DOI 10.1016/j.jcws.2012.04.001
+   Reule RB, 2009, DERMATOL SURG, V35, P1559, DOI 10.1111/j.1524-4725.2009.01276.x
+   Rush Zoe, 2011, Expert Rev Dermatol, V6, P395
+   Senff NJ, 2008, BLOOD, V112, P1600, DOI 10.1182/blood-2008-04-152850
+   Skowronek J, 2015, POSTEP DERM ALERGOL, V32, P362, DOI 10.5114/pdia.2015.54746
+   Specht L, 2015, INT J RADIAT ONCOL, V92, P32, DOI 10.1016/j.ijrobp.2015.01.008
+   van Hezewijk M, 2010, RADIOTHER ONCOL, V95, P245, DOI 10.1016/j.radonc.2010.02.024
+   Voit CA, 2009, J CLIN ONCOL, V27, P4994, DOI 10.1200/JCO.2008.19.0033
+   Vonderheid EC, 2002, J AM ACAD DERMATOL, V46, P95, DOI 10.1067/mjd.2002.118538
+   Wang YJ, 2018, J CUTAN PATHOL, V45, P688, DOI 10.1111/cup.13304
+   Weinstock MA, 1999, CANCER, V85, P208, DOI 10.1002/(SICI)1097-0142(19990101)85:1<208::AID-CNCR28>3.3.CO;2-U
+   Wilcox RA, 2016, AM J HEMATOL, V91, P152, DOI [10.1002/ajh.24233, 10.1002/ajh.24462]
+   Yamashita T, 2012, AN BRAS DERMATOL, V87, P817, DOI 10.1590/S0365-05962012000600001
+   Zaorsky NG, 2018, RADIOTHER ONCOL, V126, P386, DOI 10.1016/j.radonc.2017.12.029
+NR 63
+TC 2
+Z9 2
+U1 0
+U2 4
+PU W B SAUNDERS CO-ELSEVIER INC
+PI PHILADELPHIA
+PA 1600 JOHN F KENNEDY BOULEVARD, STE 1800, PHILADELPHIA, PA 19103-2899 USA
+SN 0889-8588
+EI 1558-1977
+J9 HEMATOL ONCOL CLIN N
+JI Hematol. Oncol. Clin. North Am.
+PD FEB
+PY 2020
+VL 34
+IS 1
+BP 189
+EP +
+DI 10.1016/j.hoc.2019.09.008
+PG 16
+WC Oncology; Hematology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Oncology; Hematology
+GA JS6IZ
+UT WOS:000500410200012
+PM 31739944
+DA 2025-04-02
+ER
+
+PT J
+AU Connolly, KL
+   Nehal, KS
+   Disa, JJ
+AF Connolly, Karen L.
+   Nehal, Kishwer S.
+   Disa, Joseph J.
+TI Evidence-Based Medicine: Cutaneous Facial Malignancies: Nonmelanoma Skin
+   Cancer
+SO PLASTIC AND RECONSTRUCTIVE SURGERY
+LA English
+DT Article
+ID SQUAMOUS-CELL CARCINOMA; MOHS MICROGRAPHIC SURGERY; BASAL-CELL; SURGICAL
+   EXCISION; RISK-FACTORS; SEBACEOUS CARCINOMA; PROGNOSTIC-FACTORS; LOCAL
+   RECURRENCE; HEAD; MARGINS
+AB Skin malignancies are the most prevalent cancers, and plastic surgeons are often the primary physicians engaged in diagnosis and management of these lesions. Proper management includes distinguishing between high-risk and low-risk lesions and determining treatment accordingly. The aim of this Continuing Medical Education article is to review the diagnosis and management of common and uncommon facial skin malignancies, including basal cell carcinoma, squamous cell carcinoma, actinic keratosis, keratoacanthoma, Merkel cell carcinoma, atypical fibroxanthoma, sebaceous carcinoma, and microcystic adnexal carcinoma.
+C1 Mem Sloan Kettering Canc Ctr, Dermatol Serv, 1275 York Ave, New York, NY 10021 USA.
+   [Disa, Joseph J.] Mem Sloan Kettering Canc Ctr, Plast Surg Serv, 1275 York Ave, New York, NY 10065 USA.
+C3 Memorial Sloan Kettering Cancer Center; Memorial Sloan Kettering Cancer
+   Center
+RP Disa, JJ (corresponding author), Mem Sloan Kettering Canc Ctr, Plast Surg Serv, 1275 York Ave, New York, NY 10065 USA.
+EM disaj@mskcc.org
+CR ABIDE JM, 1984, PLAST RECONSTR SURG, V73, P492, DOI 10.1097/00006534-198403000-00030
+   Alam M, 2003, J AM ACAD DERMATOL, V48, P385, DOI 10.1067/mjd.2003.184
+   [Anonymous], 2010, AJCC CANC STAGING MA
+   Bath-Hextall FJ, 2013, COCHRANE DB SYST REV, V6, DOI DOI 10.1002/14651858.CD007281.PUB2
+   Bichakjian CK, 2014, J NATL COMPR CANC NE, V12, P410, DOI 10.6004/jnccn.2014.0041
+   Bozan A, 2015, DERMATOL SURG, V41, P761, DOI 10.1097/DSS.0000000000000394
+   Brantsch KD, 2008, LANCET ONCOL, V9, P713, DOI 10.1016/S1470-2045(08)70178-5
+   BRODLAND DG, 1992, J AM ACAD DERMATOL, V27, P241, DOI 10.1016/0190-9622(92)70178-I
+   Brougham NDLS, 2012, J SURG ONCOL, V106, P811, DOI 10.1002/jso.23155
+   Chiller K, 2000, ARCH DERMATOL, V136, P1355, DOI 10.1001/archderm.136.11.1355
+   Choi JH, 2013, ARCH PLAST SURG-APS, V40, P387, DOI 10.5999/aps.2013.40.4.387
+   Chren MM, 2011, ARCH DERMATOL, V147, P540, DOI 10.1001/archdermatol.2011.109
+   Christenson LJ, 2005, JAMA-J AM MED ASSOC, V294, P681, DOI 10.1001/jama.294.6.681
+   Clayman GL, 2005, J CLIN ONCOL, V23, P759, DOI 10.1200/JCO.2005.02.155
+   Cribier B, 1999, DERMATOLOGY, V199, P208, DOI 10.1159/000018276
+   Dasgupta T, 2009, CANCER-AM CANCER SOC, V115, P158, DOI 10.1002/cncr.23952
+   Davis JL, 1997, DERMATOL SURG, V23, P105, DOI 10.1111/j.1524-4725.1997.tb00670.x
+   DODSON JM, 1991, ARCH DERMATOL, V127, P1029, DOI 10.1001/archderm.127.7.1029
+   [Edge SE. American Joint Committee on Cancer American Joint Committee on Cancer], 2010, AJCC CANC STAGING MA, V7th, P301
+   Ghosh S, 2009, J LARYNGOL OTOL, V123, P195, DOI 10.1017/S0022215108002612
+   Girschik J, 2008, CANCER CAUSE CONTROL, V19, P879, DOI 10.1007/s10552-008-9150-9
+   Gulleth Y, 2010, PLAST RECONSTR SURG, V126, P1222, DOI 10.1097/PRS.0b013e3181ea450d
+   Gupta AK, 2012, COCHRANE DB SYST REV, DOI 10.1002/14651858.CD004415.pub2
+   Harms KL, 2013, JAMA DERMATOL, V149, P607, DOI 10.1001/jamadermatol.2013.448
+   Haws AL, 2012, J AM ACAD DERMATOL, V66, P106, DOI 10.1016/j.jaad.2011.02.042
+   Heath M, 2008, J AM ACAD DERMATOL, V58, P375, DOI 10.1016/j.jaad.2007.11.020
+   HODAK E, 1993, AM J DERMATOPATH, V15, P332, DOI 10.1097/00000372-199308000-00007
+   Ingram JR, 2009, CLIN EXP DERMATOL, V34, P264, DOI 10.1111/j.1365-2230.2008.02830.x
+   Iorio ML, 2013, PLAST RECONSTR SURG, V132, P1631, DOI 10.1097/PRS.0b013e3182a8085f
+   Jambusaria-Pahlajani A, 2013, JAMA DERMATOL, V149, P402, DOI 10.1001/jamadermatol.2013.2456
+   Karagas MR, 2007, EPIDEMIOLOGY, V18, P776, DOI 10.1097/EDE.0b013e3181567ebe
+   Karia PS, 2013, J AM ACAD DERMATOL, V68, P957, DOI 10.1016/j.jaad.2012.11.037
+   Kimyai-Asadi A, 2005, J AM ACAD DERMATOL, V53, P464, DOI 10.1016/j.jaad.2005.03.038
+   Kraft S, 2014, ARCH PATHOL LAB MED, V138, P759, DOI 10.5858/arpa.2013-0157-RA
+   Kyllo RL, 2015, DERMATOL SURG, V41, P1, DOI 10.1097/DSS.0000000000000152
+   Kyrgidis A, 2010, EUR J CANCER, V46, P1563, DOI 10.1016/j.ejca.2010.02.046
+   Kyrgidis A, 2010, J SURG RES, V159, P545, DOI 10.1016/j.jss.2008.11.834
+   Leibovitch I, 2005, J AM ACAD DERMATOL, V53, P261, DOI 10.1016/j.jaad.2005.03.048
+   Lewis KG, 2006, ARCH DERMATOL, V142, P693, DOI 10.1001/archderm.142.6.693
+   Lichter MD, 2000, ARCH DERMATOL, V136, P1007, DOI 10.1001/archderm.136.8.1007
+   Lomas A, 2012, BRIT J DERMATOL, V166, P1069, DOI 10.1111/j.1365-2133.2012.10830.x
+   Marcil I, 2000, ARCH DERMATOL, V136, P1524, DOI 10.1001/archderm.136.12.1524
+   MARKS R, 1986, BRIT J DERMATOL, V115, P649, DOI 10.1111/j.1365-2133.1986.tb06644.x
+   Mehrany K, 2005, J AM ACAD DERMATOL, V53, P1067, DOI 10.1016/j.jaad.2005.08.055
+   MILLER DL, 1994, J AM ACAD DERMATOL, V30, P774, DOI 10.1016/S0190-9622(08)81509-5
+   Miller SJ, 2010, J NATL COMPR CANC NE, V8, P836, DOI 10.6004/jnccn.2010.0062
+   Mosterd K, 2008, LANCET ONCOL, V9, P1149, DOI 10.1016/S1470-2045(08)70260-2
+   Motley R, 2003, BRIT J PLAST SURG, V56, P85, DOI 10.1016/S0007-1226(03)00028-6
+   Netscher DT, 2011, PLAST RECONSTR SURG, V127, p37E, DOI 10.1097/PRS.0b013e318206352b
+   Ortonne JP, 2002, BRIT J DERMATOL, V146, P20, DOI 10.1046/j.1365-2133.146.s61.6.x
+   Petrie M, 2010, DERMATOL SURG, V36, P1209, DOI 10.1111/j.1524-4725.2010.01610.x
+   Reinstadler DR, 2012, FACIAL PLAST SURG CL, V20, P483, DOI 10.1016/j.fsc.2012.08.002
+   Riddel C, 2011, J AM ACAD DERMATOL, V64, P1147, DOI 10.1016/j.jaad.2010.02.057
+   Rogers CR, 2011, PLAST RECONSTR SURG, V127, P940, DOI 10.1097/PRS.0b013e318204aeb2
+   Rogers HW, 2010, ARCH DERMATOL, V146, P283, DOI 10.1001/archdermatol.2010.19
+   Roozeboom MH, 2013, ACTA DERM-VENEREOL, V93, P417, DOI 10.2340/00015555-1501
+   ROWE DE, 1992, J AM ACAD DERMATOL, V26, P976, DOI 10.1016/0190-9622(92)70144-5
+   Saini AT, 2015, ONCOTARGETS THER, V8, DOI 10.2147/OTT.S72202
+   Santos-Juanes J, 2015, BRIT J DERMATOL, V173, P42, DOI 10.1111/bjd.13870
+   Savage JA, 2014, AM J DERMATOPATH, V36, P422, DOI 10.1097/DAD.0000000000000031
+   Schell AE, 2013, JAMA FACIAL PLAST SU, V15, P337, DOI 10.1001/jamafacial.2013.1011
+   Schmults CD, 2013, JAMA DERMATOL, V149, P541, DOI 10.1001/jamadermatol.2013.2139
+   Smeets NWJ, 2004, LANCET, V364, P1766, DOI 10.1016/S0140-6736(04)17399-6
+   Smith FO, 2015, CANCER-AM CANCER SOC, V121, P3252, DOI 10.1002/cncr.29452
+   Staiano JJ, 2004, EUR J PLAST SURG, V27, P135
+   Stern RS, 2010, ARCH DERMATOL, V146, P279, DOI 10.1001/archdermatol.2010.4
+   Tryggvason G, 2012, HEAD NECK-J SCI SPEC, V34, P1765, DOI 10.1002/hed.22009
+   van Loo E, 2014, EUR J CANCER, V50, P3011, DOI 10.1016/j.ejca.2014.08.018
+   Von Hoff DD, 2009, NEW ENGL J MED, V361, P1164, DOI 10.1056/NEJMoa0905360
+   WOLF DJ, 1987, ARCH DERMATOL, V123, P340, DOI 10.1001/archderm.123.3.340
+   Wong CSM, 2003, BMJ-BRIT MED J, V327, P794, DOI 10.1136/bmj.327.7418.794
+NR 71
+TC 13
+Z9 14
+U1 0
+U2 3
+PU LIPPINCOTT WILLIAMS & WILKINS
+PI PHILADELPHIA
+PA TWO COMMERCE SQ, 2001 MARKET ST, PHILADELPHIA, PA 19103 USA
+SN 0032-1052
+EI 1529-4242
+J9 PLAST RECONSTR SURG
+JI Plast. Reconstr. Surg.
+PD JAN
+PY 2017
+VL 139
+IS 1
+BP 181E
+EP 190E
+DI 10.1097/PRS.0000000000002853
+PG 10
+WC Surgery
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Surgery
+GA EK6RF
+UT WOS:000394051100019
+PM 28027254
+DA 2025-04-02
+ER
+
+PT J
+AU AlFada, MA
+   Alotaibi, H
+   Madani, A
+   Alshayea, IF
+   Alodhayani, AA
+AF AlFada, Mohammed A.
+   Alotaibi, Hend
+   Madani, Abdulaziz
+   Alshayea, Ibrahim F.
+   Alodhayani, Abdulaziz A.
+TI Competency of Family Medicine Residents in Performing Skin Cancer
+   Examination
+SO JOURNAL OF CANCER EDUCATION
+LA English
+DT Article; Early Access
+DE Skin cancer; Skin cancer examination; Skin cancer screening; Resident;
+   Family medicine
+ID MANAGED CARE; MELANOMA; PREVENTION; DERMATOLOGISTS; PHYSICIANS; PATTERNS
+AB Early recognition of skin cancer reduces associated morbidity and improves survival. Most patients with suspicious skin lesions present to family medicine physicians. We aimed to evaluate the self-reported competency of family medicine residents in performing skin cancer examination (SCE) and assess the impact of different factors on their competency. All family medicine residents completed a previously validated questionnaire aimed at evaluating their skin cancer examination competency in this cross-sectional study. In total, 250 residents participated in this study. More than half of the residents never had a rotation in dermatology or received training under the supervision of a dermatologist. Approximately 70%, 72%, and 77% of residents had not observed SCE, received SCE training, and performed SCE, respectively. Although most residents were aware of the risk factors for skin cancer and the ABCD acronym for melanoma, only one out of ten residents screened their patients for these factors, enquired about changes in skin lesions, and personally practiced SCE. Only 16% of family medicine residents consider themselves competent in performing SCE. Training under the guidance of a dermatologist, SCE training, evaluating patients for cancer risk factors and any changes in moles, and SCE practice on personal level were associated with SCE competency. Multivariate analysis showed a significant association between the frequency of observing SCE and competency in performing SCE. Only 16% of family medicine residents considered themselves competent in performing SCE. The frequency of observation of SCE during residency was a significant predictor of self-reported competency in performing SCE.
+C1 [AlFada, Mohammed A.; Alotaibi, Hend; Madani, Abdulaziz] King Saud Univ, Coll Med, Dept Dermatol, POB 240997, Riyadh 11322, Saudi Arabia.
+   [Alshayea, Ibrahim F.] King Saud Univ, King Saud Univ Med City, Coll Med, Dept Family & Community Med, Riyadh, Saudi Arabia.
+   [Alodhayani, Abdulaziz A.] King Saud Univ, Coll Med, Dept Family & Community Med, Riyadh, Saudi Arabia.
+C3 King Saud University; King Saud University; King Saud University
+RP AlFada, MA (corresponding author), King Saud Univ, Coll Med, Dept Dermatol, POB 240997, Riyadh 11322, Saudi Arabia.
+EM malshahwan@ksu.edu.sa
+RI Alotaibi, Hend/IYS-3631-2023
+CR Alford DP, 2008, BMC MED EDUC, V8, DOI 10.1186/1472-6920-8-11
+   Brady MS, 2000, CANCER-AM CANCER SOC, V89, P342, DOI 10.1002/1097-0142(20000715)89:2<342::AID-CNCR19>3.0.CO;2-P
+   Burge SM, 2004, CLIN EXP DERMATOL, V29, P441, DOI 10.1111/j.1365-2230.2004.01546.x
+   Charan Jaykaran, 2013, Indian J Psychol Med, V35, P121, DOI 10.4103/0253-7176.116232
+   Epstein DS, 1999, JAMA-J AM MED ASSOC, V281, P640, DOI 10.1001/jama.281.7.640
+   Epstein RM, 2007, NEW ENGL J MED, V356, P387, DOI 10.1056/NEJMra054784
+   Feldman SR, 1996, J INVEST DERMATOL, V107, P860, DOI 10.1111/1523-1747.ep12331162
+   Feldman SR, 2000, J AM ACAD DERMATOL, V43, P234, DOI 10.1067/mjd.2000.105559
+   Freedberg KA, 1999, J AM ACAD DERMATOL, V41, P738, DOI 10.1016/S0190-9622(99)70010-1
+   Geller AC, 2002, ARCH DERMATOL, V138, P1201, DOI 10.1001/archderm.138.9.1201
+   Geller AC, 2007, J AM ACAD DERMATOL, V57, P555, DOI 10.1016/j.jaad.2007.06.032
+   Gerbert B, 1998, J GEN INTERN MED, V13, P91, DOI 10.1046/j.1525-1497.1998.00024.x
+   Gerbert B, 1996, ARCH DERMATOL, V132, P1030, DOI 10.1001/archderm.132.9.1030
+   Goldsmith LA, 1996, J AM ACAD DERMATOL, V35, P748, DOI 10.1016/S0190-9622(96)90731-8
+   Goulart JM, 2012, J AM ACAD DERMATOL, V67, P606, DOI 10.1016/j.jaad.2011.12.007
+   IfHMa Evaluation, 2018, Global Burden of Disease Study 2017 Results Internet
+   KARAKOUSIS CP, 1989, CANCER-AM CANCER SOC, V64, P1432, DOI 10.1002/1097-0142(19891001)64:7<1432::AID-CNCR2820640712>3.0.CO;2-M
+   KOH HK, 1992, J AM ACAD DERMATOL, V26, P914, DOI 10.1016/0190-9622(92)70132-Y
+   Lim LS, 2008, AM J PREV MED, V34, P164, DOI 10.1016/j.amepre.2007.10.003
+   McPherson M, 2006, J AM ACAD DERMATOL, V54, P783, DOI 10.1016/j.jaad.2005.08.065
+   Shellenberger RA, 2018, J GEN INTERN MED, V33, P1839, DOI 10.1007/s11606-018-4572-x
+   Urban K, 2021, JAAD INT, V2, P98, DOI 10.1016/j.jdin.2020.10.013
+   Wise E, 2009, ARCH DERMATOL, V145, P1131, DOI 10.1001/archdermatol.2009.242
+NR 23
+TC 0
+Z9 0
+U1 2
+U2 2
+PU SPRINGER
+PI NEW YORK
+PA ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN 0885-8195
+EI 1543-0154
+J9 J CANCER EDUC
+JI J. Cancer Educ.
+PD 2024 OCT 23
+PY 2024
+DI 10.1007/s13187-024-02530-w
+EA OCT 2024
+PG 9
+WC Oncology; Education, Scientific Disciplines; Public, Environmental &
+   Occupational Health
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Oncology; Education & Educational Research; Public, Environmental &
+   Occupational Health
+GA J8A0R
+UT WOS:001339220300002
+PM 39443413
+DA 2025-04-02
+ER
+
+PT J
+AU El-Arabey, AA
+   Ghramh, HA
+AF El-Arabey, Amr Ahmed
+   Ghramh, Hamed A.
+TI Bee venom: Yesterday's enemy becomes modern medicine for skin cancer
+SO EXPERIMENTAL CELL RESEARCH
+LA English
+DT Review
+DE Bee venom; Melanoma skin; Non-melanoma skin cancer; Melittin;
+   Phospholipase A2; Bee
+ID THERAPY; MELITTIN; CELLS; RISK
+AB Malignant melanoma is one of the most lethal human malignancies, particularly when it spreads from its initial site in the skin to distant locations with few therapeutic options. While a range of treatment approaches exist, such as chemotherapy, radiation, immunotherapy, and targeted therapy, they typically fail to treat skin cancer, particularly in its late stages. The complex cellular and molecular mechanisms that drive melanoma growth and metastatic dissemination are both varied and complicated, posing significant challenges to the development of effective treatment approaches. As the incidence and burden of this malignancy increase, there is an urgent need for innovative therapeutic techniques. Therefore, it is vital to research alternate therapy options. Several research undertaken in recent years have found that bee venom influences a variety of cancers. The more research into using bee venom to cure skin cancer, the less attention it receives. In this context, the purpose of this proposal is to review a comprehensive assessment of the clinical impact of bee venom against skin cancer, as well as to highlight challenges and excitement down the road.
+C1 [El-Arabey, Amr Ahmed] King Khalid Univ, Appl Coll, POB 9004, Abha 61413, Saudi Arabia.
+   [El-Arabey, Amr Ahmed; Ghramh, Hamed A.] King Khalid Univ, Ctr Bee Res & Its Prod, POB 9004, Abha 61413, Saudi Arabia.
+   [El-Arabey, Amr Ahmed] Al Azhar Univ, Fac Pharm, Dept Pharmacol & Toxicol, Cairo 11751, Egypt.
+   [Ghramh, Hamed A.] King Khalid Univ, Fac Sci, Biol Dept, POB 9004, Abha 61413, Saudi Arabia.
+C3 King Khalid University; King Khalid University; Egyptian Knowledge Bank
+   (EKB); Al Azhar University; King Khalid University
+RP El-Arabey, AA (corresponding author), King Khalid Univ, Appl Coll, POB 9004, Abha 61413, Saudi Arabia.
+EM ph.amrcapa@gmail.com
+FU Deanship of Scientific Research at King Khalid University, Saudi Arabia
+   [RGP.2/545/45]
+FX The authors extend their appreciation to the Deanship of Scientific
+   Research at King Khalid University, Saudi Arabia for funding this work
+   through Large Groups (RGP.2/545/45) .
+CR Abd El-Wahed AA, 2021, TOXINS, V13, DOI 10.3390/toxins13110810
+   Ageitos L, 2022, INT J MOL SCI, V23, DOI 10.3390/ijms232315437
+   Almunia C, 2013, PLOS ONE, V8, DOI 10.1371/journal.pone.0067645
+   Alqutub AN, 2011, WORLD J HEPATOL, V3, P268, DOI 10.4254/wjh.v3.i10.268
+   Cui ZY, 2024, BIOMED PHARMACOTHER, V179, DOI 10.1016/j.biopha.2024.117385
+   Danielsen EM, 2018, BBA-BIOMEMBRANES, V1860, P1589, DOI 10.1016/j.bbamem.2018.05.015
+   Djavid AR, 2021, CANCERS, V13, DOI 10.3390/cancers13194914
+   Erkoc P, 2022, TOXINS, V14, DOI 10.3390/toxins14120818
+   Fania L, 2021, BIOMEDICINES, V9, DOI 10.3390/biomedicines9020171
+   Gajski G, 2024, TOXINS, V16, DOI 10.3390/toxins16030117
+   Garcovich S, 2017, AGING DIS, V8, P643, DOI 10.14336/AD.2017.0503
+   Garrison ZR, 2023, LIFE-BASEL, V13, DOI 10.3390/life13040974
+   Gostaviceanu A, 2023, PHARMACEUTICS, V15, DOI 10.3390/pharmaceutics15082091
+   Guha S, 2021, BIOCHEM PHARMACOL, V193, DOI 10.1016/j.bcp.2021.114769
+   Han SM, 2012, TOX RESEARCH, V28, P1, DOI 10.5487/TR.2012.28.1.001
+   Haque S, 2023, J CANCER RES CLIN, V149, P17709, DOI 10.1007/s00432-023-05458-8
+   Hartmann A, 2016, PLOS ONE, V11, DOI 10.1371/journal.pone.0158235
+   Hasan N, 2023, MOL CANCER, V22, DOI 10.1186/s12943-023-01854-3
+   Hossen MS, 2017, MOLECULES, V22, DOI 10.3390/molecules22010025
+   Huang JY, 2021, BIOSCI BIOTECH BIOCH, V85, P2250, DOI 10.1093/bbb/zbab153
+   Jeong H, 2021, INT J OBESITY, V45, P1656, DOI 10.1038/s41366-021-00823-4
+   Jepson TA, 2022, BIOPHYS J, V121, P1417, DOI 10.1016/j.bpj.2022.03.019
+   Kang TY, 2018, INT J NANOMED, V13, P3251, DOI 10.2147/IJN.S156346
+   Kowalski S, 2024, MOLECULES, V29, DOI 10.3390/molecules29030728
+   Kwon NY, 2022, TOXINS, V14, DOI 10.3390/toxins14070460
+   Li QQ, 2018, NEUROCHEM INT, V118, P34, DOI 10.1016/j.neuint.2018.04.002
+   Lim HN, 2019, MOLECULES, V24, DOI 10.3390/molecules24050929
+   Liu CC, 2016, CANCER CHEMOTH PHARM, V78, P1113, DOI 10.1007/s00280-016-3160-1
+   Liu X, 2002, J PHARM PHARMACOL, V54, P1083, DOI 10.1211/002235702320266235
+   Liu Yuxin, 2014, Mol Cell Pharmacol, V6, P228
+   Ma R, 2017, ONCOTARGET, V8, P100908, DOI 10.18632/oncotarget.21740
+   Malek A., 2023, Cancers, V15
+   Malek A, 2022, FRONT NEUROSCI-SWITZ, V16, DOI 10.3389/fnins.2022.792970
+   Masters Alina, 2014, Brain Disord Ther, V4
+   Moga MA, 2018, MOLECULES, V23, DOI 10.3390/molecules23030692
+   Murakami M, 2023, IMMUNOL REV, V317, P42, DOI 10.1111/imr.13205
+   Nowacka A, 2023, CANCERS, V15, DOI 10.3390/cancers15164088
+   Obeidat M, 2023, BMC COMPLEMENT MED, V23, DOI 10.1186/s12906-023-03897-x
+   Oliveria SA, 2006, ARCH DIS CHILD, V91, P131, DOI 10.1136/adc.2005.086918
+   Pandey P, 2023, NUTRIENTS, V15, DOI 10.3390/nu15143111
+   Pucca MB, 2019, FRONT IMMUNOL, V10, DOI 10.3389/fimmu.2019.02090
+   Saginala Kalyan, 2021, Med Sci (Basel), V9, DOI 10.3390/medsci9040063
+   Sharaf SE, 2022, INT J GEN MED, V15, P1171, DOI 10.2147/IJGM.S351315
+   Shi PY, 2022, FRONT PHARMACOL, V13, DOI 10.3389/fphar.2022.1001553
+   Soltan-Alinejad P, 2022, IRAN J MED SCI, V47, P300, DOI 10.30476/IJMS.2021.88511.1927
+   Tas F, 2012, J ONCOL, V2012, DOI 10.1155/2012/647684
+   Tetikoglu S, 2023, CHEM BIODIVERS, V20, DOI 10.1002/cbdv.202300401
+   Wehbe R, 2019, MOLECULES, V24, DOI 10.3390/molecules24162997
+   Welker S, 2011, BIOCHIMIE, V93, P195, DOI 10.1016/j.biochi.2010.09.012
+   Wu S, 2014, BRIT J CANCER, V110, P1855, DOI 10.1038/bjc.2014.43
+   Wunderlich K, 2024, CANCERS, V16, DOI 10.3390/cancers16051016
+   Yu X, 2020, NAT COMMUN, V11, DOI 10.1038/s41467-020-14906-9
+   Zhang H, 2014, PLOS ONE, V9, DOI 10.1371/journal.pone.0095520
+   Zocchi L, 2021, J CLIN MED, V10, DOI 10.3390/jcm10163760
+NR 54
+TC 0
+Z9 0
+U1 1
+U2 1
+PU ELSEVIER INC
+PI SAN DIEGO
+PA 525 B STREET, STE 1900, SAN DIEGO, CA 92101-4495 USA
+SN 0014-4827
+EI 1090-2422
+J9 EXP CELL RES
+JI Exp. Cell Res.
+PD FEB 15
+PY 2025
+VL 445
+IS 2
+AR 114435
+DI 10.1016/j.yexcr.2025.114435
+PG 9
+WC Oncology; Cell Biology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Oncology; Cell Biology
+GA X5L3Y
+UT WOS:001425759000001
+PM 39923827
+DA 2025-04-02
+ER
+
+PT J
+AU Dummer, R
+AF Dummer, Reinhard
+TI Precision medicine and skin cancer therapy: dealing with a moving target
+SO CURRENT OPINION IN ONCOLOGY
+LA English
+DT Review
+ID INHIBITORS
+C1 Univ Zurich Hosp, Dept Dermatol, CH-8091 Zurich, Switzerland.
+C3 University of Zurich; University Zurich Hospital
+RP Dummer, R (corresponding author), Univ Zurich Hosp, Dept Dermatol, Gloriastr 31, CH-8091 Zurich, Switzerland.
+EM reinhard.dummer@usz.ch
+RI Dummer, Reinhard/JQI-5867-2023
+CR Goldinger SM, 2012, EUR J IMMUNOL, V42, P3049, DOI 10.1002/eji.201142361
+   Grimaldi AM, 2014, CURR OPIN ONCOL, V26, P196, DOI 10.1097/CCO.0000000000000050
+   Kunstfeld R, 2014, CURR OPIN ONCOL, V26, P184, DOI 10.1097/CCO.0000000000000058
+   Schoenewolf NL, 2012, EUR J CANCER, V48, P1842, DOI 10.1016/j.ejca.2012.02.049
+   Shakhova O, 2014, CURR OPIN ONCOL, V26, P215, DOI 10.1097/CCO.0000000000000046
+   Shi H, 2013, CANC DISCOV
+   Spranger S, 2013, SCI TRANSL MED, V5, DOI 10.1126/scitranslmed.3006504
+NR 7
+TC 3
+Z9 3
+U1 0
+U2 3
+PU LIPPINCOTT WILLIAMS & WILKINS
+PI PHILADELPHIA
+PA TWO COMMERCE SQ, 2001 MARKET ST, PHILADELPHIA, PA 19103 USA
+SN 1040-8746
+EI 1531-703X
+J9 CURR OPIN ONCOL
+JI Curr. Opin. Oncol.
+PD MAR
+PY 2014
+VL 26
+IS 2
+BP 182
+EP 183
+DI 10.1097/CCO.0000000000000059
+PG 2
+WC Oncology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Oncology
+GA AD7NS
+UT WOS:000333451500008
+PM 24469023
+DA 2025-04-02
+ER
+
+PT J
+AU Rees, J
+AF Rees, Jl
+TI Skin cancer, and some limitations on how we innovate and practice
+   medicine
+SO BRITISH JOURNAL OF DERMATOLOGY
+LA English
+DT Article
+ID HEALTH-CARE
+AB Successfully delivering medical care and acquiring and disseminating the new knowledge that underpins clinical advance requires dealing with a number of both theoretical and organizational issues that may impede progress. Firstly, we have to move beyond the idea that biology and medicine are synonymous, and realize that tropes such as 'bench to bedside' or 'translational' frequently do not capture the way medical advance occurs. Medicine is more engineering than science, and the constraints imposed by society and economics, as well as historical models of working, may all delay improvements in healthcare delivery. Secondly, the generation of new ideas is influenced by the social organization and financial underpinning of science. Comparisons with other areas of science and technology suggest that medical science is dysfunctional and lacking in genuine innovation, particularly when cost is factored in as a key denominator. There are reasons to believe that matters are getting worse, and that the climate for revolutionary discovery is less supportive in both academia and industry than it was in the mid-to-late twentieth century. Thirdly, healthcare delivery is subject to a number of factors that limit cheap and effective care. These include payment systems that encourage unnecessary care, self-interest by medical guilds and insurers, and regulators that seek to limit new ways of working. Finally, there is also a striking failure to study and understand medical competence, how we educate doctors and other clinicians, and how technology might help to reduce costs.
+C1 Univ Edinburgh, Dermatol, Edinburgh EH3 9HA, Midlothian, Scotland.
+C3 University of Edinburgh
+RP Rees, J (corresponding author), Univ Edinburgh, Dermatol, Lauriston Bldg,Lauriston Pl, Edinburgh EH3 9HA, Midlothian, Scotland.
+EM reestheskin@me.com
+CR Aiken LH, 2003, NEW ENGL J MED, V348, P164, DOI 10.1056/NEJMe020162
+   Alberts B, 2014, P NATL ACAD SCI USA, V111, P5773, DOI 10.1073/pnas.1404402111
+   [Anonymous], 1997, INNOVATORS DILEMMA N
+   Ballerini L., 2013, Color Med Image Anal, P63, DOI [10.1007/978-94-007-5389-1_4, DOI 10.1007/978-94-007-5389-1_4]
+   Ballerini L, 2010, LECT NOTES COMPUT SC, V6024, P312, DOI 10.1007/978-3-642-12239-2_32
+   Brenner S, 1998, SCIENCE, V282, P1411, DOI 10.1126/science.282.5393.1411
+   Coye MJ, 2001, HEALTH AFFAIR, V20, P44, DOI 10.1377/hlthaff.20.6.44
+   Davidoff Frank, 2008, Mens Sana Monogr, V6, P29, DOI 10.4103/0973-1229.37085
+   DeMillo RA, 2011, ABELARD TO APPLE: THE FATE OF AMERICAN COLLEGES AND UNIVERSITIES, P1
+   Emanuel EJ, 2012, JAMA-J AM MED ASSOC, V307, P1143, DOI 10.1001/jama.2012.292
+   Ericsson KA, 2006, CAMBRIDGE HANDBOOK OF EXPERTISE AND EXPERT PERFORMANCE, P1, DOI 10.2277/ 0521600812
+   Gawande A., 2010, Checklist Manifesto, the (Hb)
+   Gertner J., 2012, IDEA FACTORY BELL LA
+   Goldstein JL, 1997, J CLIN INVEST, V99, P2803, DOI 10.1172/JCI119470
+   GOROVITZ S, 1975, HASTINGS CENT REP, V5, P13, DOI 10.2307/3560992
+   Healy David., 1998, The Psychopharmacologists, V2
+   Lawrence PA, 2007, CURR BIOL, V17, pR583, DOI 10.1016/j.cub.2007.06.014
+   Lawrence PA, 2009, PLOS BIOL, V7, DOI 10.1371/journal.pbio.1000197
+   Margolis DJ, 1998, ARCH DERMATOL, V134, P1151, DOI 10.1001/archderm.134.9.1151
+   McCaul KA, 2008, CANCER CAUSE CONTROL, V19, P451, DOI 10.1007/s10552-007-9106-5
+   Pershing S, 2013, ACAD MED, V88, P1798, DOI 10.1097/ACM.0000000000000020
+   Rees J, 2002, SCIENCE, V296, P698, DOI 10.1126/science.296.5568.698
+   Rees JL, 2008, CLIN EXP DERMATOL, V33, P390, DOI 10.1111/j.1365-2230.2008.02868.x
+   Rees JL, 2012, J ROY SOC MED, V105, P408, DOI 10.1258/jrsm.2012.120164
+   Scannell JW, 2012, NAT REV DRUG DISCOV, V11, P191, DOI 10.1038/nrd3681
+   Shasha D., 1995, Out of their minds: The lives and discoveries of 15 great computer scientists
+   Smith R, 1998, J INVEST DERMATOL, V111, P119, DOI 10.1046/j.1523-1747.1998.00252.x
+   Susskind R.E., 2010, The end of lawyers?: rethinking the nature of legal services
+   Valverde P, 1996, HUM MOL GENET, V5, P1663, DOI 10.1093/hmg/5.10.1663
+   Wennberg J.E., 2010, TRACKING MED RES QUE
+   Ziman John M, 2000, Real science: what it is, and what it means
+NR 31
+TC 0
+Z9 0
+U1 0
+U2 3
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 0007-0963
+EI 1365-2133
+J9 BRIT J DERMATOL
+JI Br. J. Dermatol.
+PD AUG
+PY 2015
+VL 173
+IS 2
+BP 547
+EP 551
+DI 10.1111/bjd.13863
+PG 5
+WC Dermatology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Dermatology
+GA CQ6EB
+UT WOS:000360696100040
+PM 26346089
+DA 2025-04-02
+ER
+
+PT J
+AU Wilkinson, D
+   Bourne, P
+   Dixon, A
+   Kitchener, S
+AF Wilkinson, D
+   Bourne, P
+   Dixon, A
+   Kitchener, S
+TI Skin cancer medicine in primary care: towards an agenda for quality
+   health outcomes
+SO MEDICAL JOURNAL OF AUSTRALIA
+LA English
+DT Article
+ID MELANOMA
+AB The number of skin cancer clinics functioning within Australia's primary care environment is increasing rapidly, and significant concerns have been raised about the type and quality of work done by some doctors in some clinics.
+   Mainstream general practice is threatened by perceived fragmentation, and specialist practice in dermatology and plastic surgery is threatened by encroachment into their domains of practice.
+   We propose an agenda of training, standards, accreditation, audit and research to ensure that skin cancer clinics provide optimal health outcomes for patients.
+C1 Univ Queensland, Sch Med, Herston, Qld 4006, Australia.
+   Skincanceronly, Belmont, Vic, Australia.
+C3 University of Queensland
+RP Wilkinson, D (corresponding author), Univ Queensland, Sch Med, Herston Rd, Herston, Qld 4006, Australia.
+EM david.wilkinson@uq.edu.au
+RI Wilkinson, David/A-6207-2008; Kitchener, Scott/M-1885-2013
+OI Kitchener, Scott/0000-0002-2656-7588
+CR [Anonymous], CANC AUSTR 2001
+   *AUSTR I HLTH WELF, 2002, HLTH WELF EXP SER, V22
+   Osborne JE, 2003, BRIT J DERMATOL, V148, P252, DOI 10.1046/j.1365-2133.2003.05154.x
+   Staples MP, 2003, 2002 NATL NONMELANOM
+   Westerhoff K, 2000, BRIT J DERMATOL, V143, P1016, DOI 10.1046/j.1365-2133.2000.03836.x
+   Wilkinson D, 2005, MED J AUSTRALIA, V183, P84, DOI 10.5694/j.1326-5377.2005.tb06929.x
+   2005, NEWCASTLE HERAL 0702
+   2005, HERALD SUN      0726
+NR 8
+TC 13
+Z9 13
+U1 0
+U2 0
+PU AUSTRALASIAN MED PUBL CO LTD
+PI SYDNEY
+PA LEVEL 1, 76 BERRY ST, SYDNEY, NSW 2060, AUSTRALIA
+SN 0025-729X
+J9 MED J AUSTRALIA
+JI Med. J. Aust.
+PD JAN 2
+PY 2006
+VL 184
+IS 1
+BP 11
+EP 12
+DI 10.5694/j.1326-5377.2006.tb00087.x
+PG 2
+WC Medicine, General & Internal
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC General & Internal Medicine
+GA 017QB
+UT WOS:000235707000004
+PM 16398623
+DA 2025-04-02
+ER
+
+PT J
+AU Farhana, A
+AF Farhana, Aisha
+TI Enhancing Skin Cancer Immunotheranostics and Precision Medicine through
+   Functionalized Nanomodulators and Nanosensors: Recent Development and
+   Prospects
+SO INTERNATIONAL JOURNAL OF MOLECULAR SCIENCES
+LA English
+DT Review
+DE skin cancer; immunotherapy; immunomodulation; nanomaterials; novel
+   nanocarriers; melanoma nanoimmunotherpy; precision medicine;
+   theranostics
+ID CARBON NANOTUBES; MELANOMA PATIENTS; NANOPARTICLES; DELIVERY; THERAPY;
+   VACCINE; NANOMATERIALS; ACTIVATION; DRUG; ACCUMULATION
+AB Skin cancers, especially melanomas, present a formidable diagnostic and therapeutic challenge to the scientific community. Currently, the incidence of melanomas shows a high increase worldwide. Traditional therapeutics are limited to stalling or reversing malignant proliferation, increased metastasis, or rapid recurrence. Nonetheless, the advent of immunotherapy has led to a paradigm shift in treating skin cancers. Many state-of-art immunotherapeutic techniques, namely, active vaccination, chimeric antigen receptors, adoptive T-cell transfer, and immune checkpoint blockers, have achieved a considerable increase in survival rates. Despite its promising outcomes, current immunotherapy is still limited in its efficacy. Newer modalities are now being explored, and significant progress is made by integrating cancer immunotherapy with modular nanotechnology platforms to enhance its therapeutic efficacy and diagnostics. Research on targeting skin cancers with nanomaterial-based techniques has been much more recent than other cancers. Current investigations using nanomaterial-mediated targeting of nonmelanoma and melanoma cancers are directed at augmenting drug delivery and immunomodulation of skin cancers to induce a robust anticancer response and minimize toxic effects. Many novel nanomaterial formulations are being discovered, and clinical trials are underway to explore their efficacy in targeting skin cancers through functionalization or drug encapsulation. The focus of this review rivets on theranostic nanomaterials that can modulate immune mechanisms toward protective, therapeutic, or diagnostic approaches for skin cancers. The recent breakthroughs in nanomaterial-based immunotherapeutic modulation of skin cancer types and diagnostic potentials in personalized immunotherapies are discussed.
+C1 [Farhana, Aisha] Jouf Univ, Coll Appl Med Sci, Dept Clin Lab Sci, Aljouf 72388, Saudi Arabia.
+C3 Al Jouf University
+RP Farhana, A (corresponding author), Jouf Univ, Coll Appl Med Sci, Dept Clin Lab Sci, Aljouf 72388, Saudi Arabia.
+RI Farhana, Aisha/AAR-7356-2020
+OI Farhana, Aisha/0000-0002-4631-2769
+FU Deanship of Scientific Research at Jouf University [DSR-2021-01-0218]
+FX This research was funded by the Deanship of Scientific Research at Jouf
+   University, grant number DSR-2021-01-0218.
+CR Abd-El-Azim H, 2022, J CONTROL RELEASE, V348, P849, DOI 10.1016/j.jconrel.2022.06.027
+   Achmad H, 2022, INT IMMUNOPHARMACOL, V113, DOI 10.1016/j.intimp.2022.109434
+   Ahmadian E, 2022, CHEMOSPHERE, V302, DOI 10.1016/j.chemosphere.2022.134826
+   Arnold M, 2022, JAMA DERMATOL, V158, P495, DOI 10.1001/jamadermatol.2022.0160
+   Ashida A, 2009, INT J CANCER, V124, P862, DOI 10.1002/ijc.24048
+   Attrill GH, 2021, PIGM CELL MELANOMA R, V34, P529, DOI 10.1111/pcmr.12926
+   Balaji A, 2017, CANCER NANOTECHNOL, V8, DOI 10.1186/s12645-017-0035-z
+   Behzadpour N, 2020, ULTRASOUND MED BIOL, V46, P2322, DOI 10.1016/j.ultrasmedbio.2020.05.003
+   Bidram M, 2021, VACCINES-BASEL, V9, DOI 10.3390/vaccines9101060
+   Binnewies M, 2018, NAT MED, V24, P541, DOI 10.1038/s41591-018-0014-x
+   Blass E, 2021, NAT REV CLIN ONCOL, V18, P215, DOI 10.1038/s41571-020-00460-2
+   Bonaccorso A, 2021, EUR J PHARM BIOPHARM, V169, P144, DOI 10.1016/j.ejpb.2021.10.005
+   Carlino MS, 2021, LANCET, V398, P1002, DOI 10.1016/S0140-6736(21)01206-X
+   Carnovale C, 2016, PROG MATER SCI, V83, P152, DOI 10.1016/j.pmatsci.2016.04.003
+   Chae YK, 2018, J IMMUNOTHER CANCER, V6, DOI 10.1186/s40425-018-0349-3
+   Chattopadhyay S, 2016, VACCINE, V34, P957, DOI 10.1016/j.vaccine.2015.12.053
+   Chauhan A, 2021, INT J MOL SCI, V22, DOI 10.3390/ijms22158037
+   Chen MKY, 2021, MED J AUSTRALIA, V215, P405, DOI 10.5694/mja2.51294
+   Chodari L, 2021, OXID MED CELL LONGEV, V2021, DOI 10.1155/2021/4946711
+   Chuchvara N, 2022, J CUTAN PATHOL, V49, P317, DOI 10.1111/cup.14186
+   Chung S, 2022, NANOSCALE HORIZ, V8, P10, DOI 10.1039/d2nh00289b
+   Cilingir EK, 2021, J COLLOID INTERF SCI, V592, P485, DOI 10.1016/j.jcis.2021.02.058
+   Cremolini C, 2021, NANOMATERIALS-BASEL, V11, DOI 10.3390/nano11030661
+   Cretella D, 2019, CANCERS, V11, DOI 10.3390/cancers11091318
+   Curran KJ, 2012, J GENE MED, V14, P405, DOI 10.1002/jgm.2604
+   Davar D, 2017, J IMMUNOTHER CANCER, V5, DOI 10.1186/s40425-017-0279-5
+   Davis LE, 2019, CANCER BIOL THER, V20, P1366, DOI 10.1080/15384047.2019.1640032
+   Lima END, 2018, MOL DIAGN THER, V22, P703, DOI 10.1007/s40291-018-0363-7
+   Debele TA, 2020, CANCERS, V12, DOI 10.3390/cancers12123773
+   Di Matteo E, 2022, EXP DERMATOL, V31, P890, DOI 10.1111/exd.14533
+   Dianzani C, 2014, BIOMED RES INT, V2014, DOI 10.1155/2014/895986
+   Dorrell DN, 2019, DERMATOL CLIN, V37, P527, DOI 10.1016/j.det.2019.05.010
+   Eftekhari A, 2019, TRAC-TREND ANAL CHEM, V116, P122, DOI 10.1016/j.trac.2019.05.004
+   Eggermont AMM, 2016, EUR J CANCER, V55, P111, DOI 10.1016/j.ejca.2015.11.014
+   Evans ER, 2018, MATER TODAY, V21, P673, DOI 10.1016/j.mattod.2017.11.022
+   Falcone I, 2020, CANCERS, V12, DOI 10.3390/cancers12102870
+   Farhana A, 2021, NANOMATERIALS-BASEL, V11, DOI 10.3390/nano11123163
+   Farhana A, 2021, MOLECULES, V26, DOI 10.3390/molecules26175414
+   Feng B, 2018, ADV MATER, V30, DOI 10.1002/adma.201803001
+   Ferrisse TM, 2022, NANOMED-NANOTECHNOL, V40, DOI 10.1016/j.nano.2021.102505
+   Fruchon S, 2009, J LEUKOCYTE BIOL, V85, P553, DOI 10.1189/jlb.0608371
+   Fujimura T, 2020, BIOMOLECULES, V10, DOI 10.3390/biom10081087
+   Fujimura T, 2018, FRONT ONCOL, V8, DOI 10.3389/fonc.2018.00003
+   Gabizon A, 2020, ACS NANO, V14, P7682, DOI 10.1021/acsnano.0c03648
+   Gao C, 2021, ADV FUNCT MATER, V31, DOI 10.1002/adfm.202102440
+   Gao S, 2021, ACS NANO, V15, P12567, DOI 10.1021/acsnano.1c02103
+   Gao Y, 2021, VIEW-CHINA, V2, DOI 10.1002/VIW.20200120
+   Gebre MS, 2021, CELL, V184, P1589, DOI 10.1016/j.cell.2021.02.030
+   Gu ZL, 2020, PHARMACEUTICS, V12, DOI 10.3390/pharmaceutics12111054
+   Hall Evan T, 2020, Am Soc Clin Oncol Educ Book, V40, P1, DOI 10.1200/EDBK_278953
+   Hansson J, 2010, ADV EXP MED BIOL, V685, P134
+   Hassan HAFM, 2016, BIOMATERIALS, V104, P310, DOI 10.1016/j.biomaterials.2016.07.005
+   Hathout R.M., 2022, Computer-Aided Formulation Development - Computer Aided Pharmaceutics and Drug Delivery: An Application Guide for Students and Researchers of Pharmaceutical Sciences, P73, DOI [10.1007/978-981-16-5180-9_3, DOI 10.1007/978-981-16-5180-9_3]
+   Hawkes JE, 2016, SEMIN ONCOL, V43, P591, DOI 10.1053/j.seminoncol.2016.08.003
+   Hawkes JE, 2013, FRONT ONCOL, V3, DOI 10.3389/fonc.2013.00160
+   Heibel HD, 2020, AM J CLIN DERMATOL, V21, P513, DOI 10.1007/s40257-020-00517-z
+   Hemmi Hiroaki, 2005, V86, P120, DOI 10.1159/000086657
+   Hobo W, 2013, CANCER IMMUNOL IMMUN, V62, P285, DOI 10.1007/s00262-012-1334-1
+   Hu JK, 2021, P NATL ACAD SCI USA, V118, DOI 10.1073/pnas.2020575118
+   Inglut CT, 2020, NANOMATERIALS-BASEL, V10, DOI 10.3390/nano10020190
+   ISHII Y, 1982, ONCOLOGY-BASEL, V39, P23, DOI 10.1159/000225598
+   Ismail TA, 2021, MOLECULES, V26, DOI 10.3390/molecules26113454
+   Jabir MS, 2021, J INORG ORGANOMET P, V31, P1241, DOI 10.1007/s10904-020-01791-4
+   Javed R, 2019, NETW MODEL ANAL HLTH, V9, DOI 10.1007/s13721-019-0209-1
+   Jo SD, 2017, NANO TODAY, V17, P23, DOI 10.1016/j.nantod.2017.10.008
+   Johann K, 2021, NAT COMMUN, V12, DOI 10.1038/s41467-021-26269-w
+   Kamiyanagi M, 2022, INT J MOL SCI, V23, DOI 10.3390/ijms232113140
+   Karges J, 2022, ANGEW CHEM INT EDIT, V61, DOI 10.1002/anie.202112236
+   Kato J, 2019, FRONT MED-LAUSANNE, V6, DOI 10.3389/fmed.2019.00180
+   Kim D, 2021, PHARMACEUTICS, V13, DOI 10.3390/pharmaceutics13040575
+   Kim H, 2018, BIOMATERIALS, V164, P38, DOI 10.1016/j.biomaterials.2018.02.034
+   Kim KS, 2021, PHARMACEUTICS, V13, DOI 10.3390/pharmaceutics13040525
+   Knudson CJ, 2021, MOL THER, V29, P2769, DOI 10.1016/j.ymthe.2021.05.011
+   Kowalski PS, 2019, MOL THER, V27, P710, DOI 10.1016/j.ymthe.2019.02.012
+   Kwak G, 2017, ACS NANO, V11, P10135, DOI 10.1021/acsnano.7b04717
+   Lalan M, 2021, FUTUR J PHARM SCI, V7, DOI 10.1186/s43094-021-00326-z
+   Lamba N, 2022, JAMA NETW OPEN, V5, DOI 10.1001/jamanetworkopen.2022.25459
+   Lenders V, 2020, NANOSCALE ADV, V2, P5046, DOI 10.1039/d0na00478b
+   Li Daiwei, 2021, JID Innov, V1, P100039, DOI 10.1016/j.xjidi.2021.100039
+   Li X, 2022, PHARMACEUTICS, V14, DOI 10.3390/pharmaceutics14061292
+   Li XX, 2021, J CONTROL RELEASE, V335, P437, DOI 10.1016/j.jconrel.2021.05.042
+   Li Z, 2022, NEOPLASIA, V24, P12, DOI 10.1016/j.neo.2021.11.013
+   Lin XN, 2021, INT J NANOMED, V16, P1889, DOI 10.2147/IJN.S290796
+   Liu C, 2020, ACS NANO, V14, P11067, DOI 10.1021/acsnano.9b10103
+   Liu TZ, 2019, ACS APPL MATER INTER, V11, P16285, DOI 10.1021/acsami.9b02062
+   Longo C, 2021, J AM ACAD DERMATOL, V84, P1568, DOI 10.1016/j.jaad.2020.07.084
+   Lopez-Campos F, 2019, REP PRACT ONCOL RADI, V24, P47, DOI 10.1016/j.rpor.2018.10.001
+   Manghnani PN, 2018, NANO-MICRO LETT, V10, DOI 10.1007/s40820-018-0214-4
+   Marzagalli M, 2019, SEMIN CANCER BIOL, V59, P236, DOI 10.1016/j.semcancer.2019.08.002
+   Maytin EV, 2020, PHOTOCHEM PHOTOBIOL, V96, P529, DOI 10.1111/php.13230
+   Medici S, 2021, SEMIN CANCER BIOL, V76, P17, DOI 10.1016/j.semcancer.2021.06.020
+   Meng ZJ, 2022, J NANOBIOTECHNOL, V20, DOI 10.1186/s12951-022-01553-z
+   Miao L, 2021, MOL CANCER, V20, DOI 10.1186/s12943-021-01335-5
+   Midoux P, 2015, EXPERT REV VACCINES, V14, P221, DOI 10.1586/14760584.2015.986104
+   Milki K, 2014, INT IMMUNOPHARMACOL, V23, P499, DOI 10.1016/j.intimp.2014.09.025
+   Mohammadzadeh Y, 2022, NAT NANOTECHNOL, V17, P442, DOI 10.1038/s41565-022-01089-1
+   Mohapatra PK, 2022, ANTI-CANCER AGENT ME, V22, P1984, DOI 10.2174/1871520621666210805125426
+   Moreira AF, 2019, PHARMACOL RES, V148, DOI 10.1016/j.phrs.2019.104438
+   Naha PC, 2018, INT J ENV RES PUB HE, V15, DOI 10.3390/ijerph15020338
+   Narayanamurthy V, 2018, RSC ADV, V8, P28095, DOI 10.1039/c8ra04164d
+   NATALI P, 1985, CANCER RES, V45, P2883
+   Nejati K, 2022, J CLUST SCI, V33, P1, DOI 10.1007/s10876-020-01955-9
+   Nikpoor AR, 2017, NANOMED-NANOTECHNOL, V13, P2671, DOI 10.1016/j.nano.2017.08.010
+   Oh BH, 2019, FRONT MED-LAUSANNE, V6, DOI 10.3389/fmed.2019.00274
+   Patrinely JR Jr, 2020, BIODRUGS, V34, P495, DOI 10.1007/s40259-020-00428-9
+   Pellacani G, 2019, J AM ACAD DERMATOL, V81, P520, DOI 10.1016/j.jaad.2019.03.085
+   Ponsaerts P, 2003, CLIN EXP IMMUNOL, V134, P378, DOI 10.1046/j.1365-2249.2003.02286.x
+   Poupot M, 2016, NANOMED-NANOTECHNOL, V12, P2321, DOI 10.1016/j.nano.2016.07.009
+   Qian C, 2020, FRONT PHARMACOL, V11, DOI 10.3389/fphar.2020.00960
+   Rajabi-Estarabadi A, 2019, LASER MED SCI, V34, P411, DOI 10.1007/s10103-018-2696-1
+   Rallis KS, 2021, ANTICANCER RES, V41, P3247, DOI 10.21873/anticanres.15110
+   Rasmussen SM, 2021, SCI REP-UK, V11, DOI 10.1038/s41598-021-00645-4
+   Rodríguez-Cerdeira C, 2017, MEDIAT INFLAMM, V2017, DOI 10.1155/2017/3264217
+   Rodríguez-Lomba E, 2022, CLIN EXP DERMATOL, V47, P529, DOI 10.1111/ced.14950
+   Rosenberg SA, 2015, SCIENCE, V348, P62, DOI 10.1126/science.aaa4967
+   Sabado RL, 2017, CELL RES, V27, P74, DOI 10.1038/cr.2016.157
+   Sabir F, 2021, BIOINTERFACE RES APP, V11, P11931, DOI 10.33263/BRIAC114.1193111955
+   Safwat MA, 2018, MOL PHARMACEUT, V15, P2194, DOI 10.1021/acs.molpharmaceut.8b00047
+   Saha T, 2022, NAT NANOTECHNOL, V17, P98, DOI 10.1038/s41565-021-01000-4
+   Sakamoto Y, 2018, J TOXICOL SCI, V43, P587, DOI 10.2131/jts.43.587
+   Sanlorenzo M, 2017, EXPERT OPIN BIOL TH, V17, P475, DOI 10.1080/14712598.2017.1289169
+   Seitter SJ, 2021, CLIN CANCER RES, V27, P5289, DOI 10.1158/1078-0432.CCR-21-1171
+   Serda M, 2020, ACS BIOMATER SCI ENG, V6, P5930, DOI 10.1021/acsbiomaterials.0c00932
+   Shadbad MA, 2021, FRONT IMMUNOL, V12, DOI 10.3389/fimmu.2021.623639
+   Sharma S, 2021, CURR PATHOBIOL REP, V9, P133, DOI 10.1007/s40139-021-00227-z
+   Shinoda Y, 2021, PHARMACEUTICALS-BASE, V14, DOI 10.3390/ph14030229
+   Shiraishi K, 2019, SCI TECHNOL ADV MAT, V20, P324, DOI 10.1080/14686996.2019.1590126
+   Singh A, 2021, EXP DERMATOL, V30, P1309, DOI 10.1111/exd.14317
+   Singh N., 2017, Nanostructures for Drug Delivery, P865, DOI 10.1016/B978-0-323-46143-6.00027-0
+   Singh P, 2018, INT J MOL SCI, V19, DOI 10.3390/ijms19071979
+   Singh V, 2021, J CONTROL RELEASE, V338, P394, DOI 10.1016/j.jconrel.2021.08.054
+   Sokol M., 2022, NANOMEDICINE-UK, DOI 10.1002/jssc.20220073
+   Song MM, 2021, INT J MOL SCI, V22, DOI 10.3390/ijms22041873
+   Stavnsbjerg C, 2022, J CONTROL RELEASE, V342, P337, DOI 10.1016/j.jconrel.2021.12.033
+   Stiegel E, 2018, DERMATOL SURG, V44, P193, DOI 10.1097/DSS.0000000000001276
+   Su L, 2021, CHEM REV, V121, P10950, DOI 10.1021/acs.chemrev.0c01338
+   Sun Y, 2015, PART FIBRE TOXICOL, V12, DOI 10.1186/s12989-015-0080-x
+   Sun Zhao, 2010, Cancer Nanotechnol, V1, P63, DOI 10.1007/s12645-010-0001-5
+   Tamura Y, 2022, INT J MOL SCI, V23, DOI 10.3390/ijms23126457
+   Teijeira A, 2019, CANCER IMMUNOL RES, V7, P1564, DOI 10.1158/2326-6066.CIR-19-0115
+   Tewabe A, 2021, J MULTIDISCIP HEALTH, V14, P1711, DOI 10.2147/JMDH.S313968
+   Thang OC, 2019, THERANOSTICS, V9, P3308, DOI 10.7150/thno.33888
+   Todaro B, 2021, BIOMATER SCI-UK, V9, P4076, DOI 10.1039/d1bm00485a
+   Tucci M, 2019, FRONT ONCOL, V9, DOI 10.3389/fonc.2019.01148
+   Vaishampayan P, 2023, MOL CARCINOGEN, V62, P52, DOI 10.1002/mc.23464
+   van der Waart AB, 2015, CANCER IMMUNOL IMMUN, V64, P645, DOI 10.1007/s00262-015-1668-6
+   Volovat SR, 2021, EXP THER MED, V21, DOI 10.3892/etm.2021.9967
+   Walker E, 2017, J AM ACAD DERMATOL, V76, P209, DOI 10.1016/j.jaad.2016.09.008
+   Wan B, 2021, BRIT J DERMATOL, V184, P1014, DOI 10.1111/bjd.19553
+   Wang C, 2017, ADV MATER, V29, DOI 10.1002/adma.201606036
+   Wang C, 2014, ADV MATER, V26, P8154, DOI 10.1002/adma.201402996
+   Wang J, 2021, NAT REV MATER, V6, P766, DOI 10.1038/s41578-021-00315-x
+   Wang Y, 2021, MOL CANCER, V20, DOI 10.1186/s12943-021-01311-z
+   Wang YL, 2017, J BIOMED NANOTECHNOL, V13, P367, DOI 10.1166/jbn.2017.2323
+   Wang ZM, 2022, J CONTROL RELEASE, V348, P1066, DOI 10.1016/j.jconrel.2022.06.012
+   Weng YH, 2020, BIOTECHNOL ADV, V40, DOI 10.1016/j.biotechadv.2020.107534
+   Wickström SL, 2018, CANCER RES, V78, DOI 10.1158/1538-7445.AM2018-CT032
+   Wilhelm S, 2016, NAT REV MATER, V1, DOI 10.1038/natrevmats.2016.14
+   Wrobel K, 2022, CANCERS, V14, DOI 10.3390/cancers14030714
+   Wu D, 2021, NANOMED-NANOTECHNOL, V32, DOI 10.1016/j.nano.2020.102333
+   Wu XY, 2022, DALTON T, V51, P2296, DOI 10.1039/d1dt03788a
+   Xia YF, 2021, J CONTROL RELEASE, V336, P262, DOI 10.1016/j.jconrel.2021.06.032
+   Xu JS, 2022, NANOMATERIALS-BASEL, V12, DOI 10.3390/nano12050743
+   Xu JJ, 2021, ADV FUNCT MATER, V31, DOI 10.1002/adfm.202008022
+   Yan HL, 2019, INT J NANOMED, V14, P10179, DOI 10.2147/IJN.S220087
+   Yan LA, 2011, NANOSCALE, V3, P362, DOI 10.1039/c0nr00647e
+   Yan W, 2020, NANOMEDICINE-UK, V15, P303, DOI 10.2217/nnm-2019-0308
+   Yoo YJ, 2022, J CONTROL RELEASE, V343, P564, DOI 10.1016/j.jconrel.2022.01.047
+   Yoon HY, 2018, BIOMATERIALS, V178, P597, DOI 10.1016/j.biomaterials.2018.03.036
+   Youden B, 2022, ACS NANO, V16, P17497, DOI 10.1021/acsnano.2c06337
+   Zhang YB, 2021, CHEM ENG J, V424, DOI 10.1016/j.cej.2021.130171
+   Zhang Y, 2019, WIRES NANOMED NANOBI, V11, DOI 10.1002/wnan.1559
+   Zhao YD, 2021, BIOMATERIALS, V268, DOI 10.1016/j.biomaterials.2020.120552
+   Zheng CX, 2021, SMALL METHODS, V5, DOI 10.1002/smtd.202001191
+   Zhi DF, 2021, J CONTROL RELEASE, V329, P1286, DOI 10.1016/j.jconrel.2020.09.021
+NR 175
+TC 11
+Z9 11
+U1 1
+U2 7
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+SN 1661-6596
+EI 1422-0067
+J9 INT J MOL SCI
+JI Int. J. Mol. Sci.
+PD FEB
+PY 2023
+VL 24
+IS 4
+AR 3493
+DI 10.3390/ijms24043493
+PG 23
+WC Biochemistry & Molecular Biology; Chemistry, Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Biochemistry & Molecular Biology; Chemistry
+GA 9H9IO
+UT WOS:000939137400001
+PM 36834917
+OA gold, Green Published
+DA 2025-04-02
+ER
+
+PT J
+AU Parvizi, MM
+   Ghahartars, M
+   Jowkar, Z
+   Saki, N
+   Kamgar, M
+   Hosseinpour, P
+   Zare, H
+   Aslani, FS
+AF Parvizi, Mohammad Mahdi
+   Ghahartars, Mehdi
+   Jowkar, Zeynab
+   Saki, Nasrin
+   Kamgar, Mahtab
+   Hosseinpour, Parisa
+   Zare, Hamid
+   Aslani, Fatemeh Sari
+TI Association of Non-Melanoma Skin Cancer with Temperament from the
+   Perspective of Traditional Persian Medicine: A Case-Control Study
+SO IRANIAN JOURNAL OF MEDICAL SCIENCES
+LA English
+DT Article
+DE &nbsp; Traditional; Skin neoplasms; Temperament; Persian medicine
+ID SMOKING
+AB Background: Non-melanoma skin cancer (NMSC) is the most common type of cancer in the world. In traditional Persian medicine (TPM), various types of temperament (Mizaj) are considered to diagnose, treat, and prevent a variety of illnesses. The present study aimed to evaluate the temperament of patients with NMSC in comparison with a control group.Methods: A case-control study was conducted in 2018 at the Dermatology Clinic of Shahid Faghihi Hospital affiliated with Shiraz University of Medical Sciences (Shiraz, Iran). A total of 110 patients, aged >= 20 years with confirmed NMSC (case group), and 181 individuals without NMSC (control group) were enrolled in the study. The temperament of the participants in both groups was evaluated using Mojahedi's Mizaj questionnaire. The data were analyzed using SPSS software, and P<0.05 was considered statistically significant. Results: The results showed that the odds ratio of developing NMSC was 2.62 (95%CI: 1.42-4.83, P=0.002) times higher in individuals with dry temperament than other types of temperament. Moreover, the odds ratio of patients with a history of chronic skin ulcers and other types of cancer was 35.7 (95%CI: 11.9-107.15, P<0.001) and 5.22 (95%CI: 1.43-19.06, P=0.012) times higher, respectively, than the control group.Conclusion: Temperament is associated with NMSC, particularly the dry temperament type, and should be considered a risk factor.
+C1 [Parvizi, Mohammad Mahdi; Aslani, Fatemeh Sari] Mol Dermatol Res Ctr, Shiraz, Iran.
+   [Parvizi, Mohammad Mahdi; Zare, Hamid] Shiraz Univ Med Sci, Res Ctr Tradit Med & Hist Med, Sch Med, Dept Persian Med, Shiraz, Iran.
+   [Parvizi, Mohammad Mahdi] Universal Sci Educ & Res Network USERN, Persian Med Network PMN, Tehran, Iran.
+   [Ghahartars, Mehdi; Saki, Nasrin] Shiraz Univ Med Sci, Mol Dermatol Res Ctr, Sch Med, Dept Dermatol, Shiraz, Iran.
+   [Jowkar, Zeynab; Kamgar, Mahtab] Shiraz Univ Med Sci, Student Res Comm, Sch Med, Shiraz, Iran.
+   [Hosseinpour, Parisa] Islamic Azad Univ, Sch Med, Dept Dermatol, Kazeroon Branch, Kazerun, Iran.
+   [Aslani, Fatemeh Sari] Shiraz Univ Med Sci, Sch Med, Dept Pathol, Shiraz, Iran.
+   [Parvizi, Mohammad Mahdi; Ghahartars, Mehdi] Shahid Faghihi Hosp, Mol Dermatol Res Ctr, Zand Blvd, Shiraz 7134844119, Iran.
+C3 Shiraz University of Medical Science; Universal Scientific Education &
+   Research Network (USERN); Shiraz University of Medical Science; Shiraz
+   University of Medical Science; Islamic Azad University; Shiraz
+   University of Medical Science; Shiraz University of Medical Science
+RP Parvizi, MM; Ghahartars, M (corresponding author), Shahid Faghihi Hosp, Mol Dermatol Res Ctr, Zand Blvd, Shiraz 7134844119, Iran.
+EM parvizim@sums.ac.ir; mghahar@sums.ac.ir
+RI Aslani, Fatemeh/U-1910-2018; Saki, Nasrin/S-1680-2017; Parvizi, Mohammad
+   Mahdi/A-3837-2017
+OI Parvizi, Mohammad Mahdi/0000-0003-1856-945X
+FU Vice -Chancellor for Research Affairs of Shiraz University of Medical
+   Sciences [14463]
+FX This manuscript was submitted in partial fulfillment of the requirements
+   for the MD degree of Zeynab Jowkar (project number: 14463) . Financial
+   support by the Vice -Chancellor for Research Affairs of Shiraz
+   University of Medical Sciences is appreciated.
+CR Ahmad A, 2015, ADV CANC RES THERAPY, V1, P1
+   Ahmed NZ, 2016, SPATULA DD, V6, P113, DOI [10.5455/spatula.20160613104257, DOI 10.5455/SPATULA.20160613104257]
+   Arzani M.A., 2008, TEB E AKBARI
+   Baldi A, 2013, SKIN CANC PRACTICAL, DOI [10.1007/978-1-4614-7357-2, DOI 10.1007/978-1-4614-7357-2]
+   Bazalinski D, 2017, WSPOLCZESNA ONKOL, V21, P197, DOI 10.5114/wo.2017.70109
+   Didona D, 2018, BIOMEDICINES, V6, DOI 10.3390/biomedicines6010006
+   Dousti M., 2012, Evidence-based traditional persian medicine Evidence-Based Practice in Complementary and Alternative Medicine, P79, DOI [10.1007/978-3-642-24565-7_5, DOI 10.1007/978-3-642-24565-7_5]
+   Iikhani R, 2019, J RES MED SCI, V24, DOI 10.4103/jrms.JRMS_980_18
+   Iranzadasl Maryam, 2020, Journal of Medicinal Plants, V19, P27, DOI 10.29252/jmp.1.73.27
+   Jahan N., 2009, EKSIR E AZAM
+   Jorjani L., 1992, ZAKHIREH KHARAZMSHAH, P101
+   Leonardi-Bee J, 2012, ARCH DERMATOL, V148, P939, DOI 10.1001/archdermatol.2012.1374
+   Mojahedi M, 2014, IRAN RED CRESCENT ME, V16, DOI 10.5812/ircmj.15924
+   Natsuga K, 2011, BRIT J DERMATOL, V165, P263, DOI 10.1111/j.1365-2133.2011.10381.x
+   Nimrouzi M, 2020, INT J DREAM RES, P119
+   Parvinroo S, 2014, IRAN J PHARM RES, V13, P177
+   Parvizi M. M., 2018, SHIRAZ E MEDICAL J, V19, DOI DOI 10.5812/SEMJ.14201
+   Parvizi MM, 2018, SHIRAZ E MED J, V19
+   Parvizi MM, 2020, DERMATOL THER, V33, DOI 10.1111/dth.13566
+   Pourshahidi Sara, 2021, Shiraz E Medical Journal, V22, DOI 10.5812/semj.102456
+   Renier C, 2017, NPJ PRECIS ONCOL, V1, DOI 10.1038/s41698-017-0015-0
+   Rollison DE, 2012, CANCER CAUSE CONTROL, V23, P245, DOI 10.1007/s10552-011-9872-y
+   Salmannezhad H, 2017, IRAN RED CRESCENT ME, V19, DOI 10.5812/ircmj.55627
+   Shah Arzani M, 2010, MOFARRAH GHOLOOB, V1, P92
+   Shamsi Y, 2016, INT J CURRENT RES RE, V8, P4
+   Shirbeigi L, 2017, Tradit Integr Med, P143, DOI DOI 10.18502/tim.v4i3.1679
+   Sina I., 2005, AL QANUN FI AL TIBB
+   SMITH RD, 1980, WESTERN J MED, V133, P367
+   Wysong A, 2014, PREV MED, V69, P8, DOI 10.1016/j.ypmed.2014.08.024
+   Zare F, 2020, DERMATOL THER, V33, DOI 10.1111/dth.13931
+NR 30
+TC 2
+Z9 2
+U1 1
+U2 1
+PU SHIRAZ UNIV MEDICAL SCIENCES
+PI SHIRAZ
+PA ZAND ST, SHIRAZ, FARS 00000, IRAN
+SN 0253-0716
+EI 1735-3688
+J9 IRAN J MED SCI
+JI Iran. J. Med. Sci.
+PD SEP
+PY 2022
+VL 47
+IS 5
+BP 477
+EP 483
+DI 10.30476/IJMS.2021.91265.2239
+PG 7
+WC Medicine, General & Internal
+WE Emerging Sources Citation Index (ESCI)
+SC General & Internal Medicine
+GA 4Y2UY
+UT WOS:000861386600010
+PM 36117574
+DA 2025-04-02
+ER
+
+PT J
+AU Jagadeesan, A
+   Dhanasekar, R
+   Mrunalini, T
+AF Jagadeesan, A.
+   Dhanasekar, R.
+   Mrunalini, T.
+TI RETRACTED: Restricted release of skin cancer medicine based on
+   fascination and dispersion rates using proportional-integral-derivative
+   controller (Retracted Article)
+SO MEASUREMENT & CONTROL
+LA English
+DT Article; Retracted Publication
+DE Malignant melanoma; biological system; mathematical modeling; equivalent
+   electrical circuit; PSPICE; fascination rate; dispersion rate; MATLAB;
+   proportional-integral-derivative controller
+ID DELIVERY
+AB Skin cancer is the most common of all cancers. About 35 million cases of skin cancer are diagnosed every year. Malignant melanoma is a dangerous type of skin cancer and it is difficult to treat. Early diagnosis and treatment can increase the survival rate from melanoma. However, the therapeutic treatment is the main option but still it is not feasible for most of the cases. The conventional method of drug release may cause damage to the normal cells present near the abnormal cells due to improper dosage of drug. In order to reduce the impact of drug in normal cells, the flow rate of the drug has to be controlled and the fascination rate of the drug by abnormal cells should be made maximum by targeted drug delivery. The proposed work is to convert the biological system comprising three layers like dermis, subcutaneous tissues, and bones and muscular layers into an equivalent electrical system. The mathematical model for the biological system is determined with its equivalent electrical system, and the tool PSPICE is used to evaluate the fascination and dispersion rate of the drug. In addition to evaluation of fascination and dispersion rate using PSPICE, the fascination rate of drug is measured individually for the three layers as well as for the combination of first two layers (dermis and subcutaneous layers) and for all the three layers using MATLAB. The comparison of the fascination and dispersion rates is done for all the three layers and the same has been analyzed by incorporating a conventional proportional-integral-derivative controller to minimize the dispersion rate.
+C1 [Jagadeesan, A.; Dhanasekar, R.] Bannari Amman Inst Technol, Dept Elect & Instrumentat Engn, Sathyamangalam 638401, India.
+   [Mrunalini, T.] Kongu Engn Coll, Dept Elect & Instrumentat Engn, Perundurai, India.
+C3 Bannari Amman Institute of Technology; Kongu Engineering College
+RP Jagadeesan, A (corresponding author), Bannari Amman Inst Technol, Dept Elect & Instrumentat Engn, Sathyamangalam 638401, India.
+EM mail4.jrnl@gmail.com
+RI Jagadeesan, Aarthi/MAI-0700-2025; RAJU, DHANASEKAR/AAV-7096-2021
+CR Ansel HC, 1995, PHARM DOSAGE FORMS D, P230
+   Bhowmik D, 2012, J PHARM INNOV, V1, P10
+   CANDAS B, 1994, IEEE T BIO-MED ENG, V41, P116, DOI 10.1109/10.284922
+   CHEN HSG, 1979, CANCER CHEMOTH PHARM, V2, P85
+   Chen T, 2012, COMPUT METH PROG BIO, V108, P973, DOI 10.1016/j.cmpb.2012.05.011
+   COBELLI C, 1985, IEEE T BIO-MED ENG, V32, P840, DOI 10.1109/TBME.1985.325499
+   Florian J.A., 2004, IFAC DYN CONTROL PRO, V37, P929
+   G'omez F., 2012, Journal of Electrical Bioimpedance, V3, P2, DOI DOI 10.5617/JEB.225
+   Goodwin GC, 1984, J CONTROL ENG, P368
+   Ionescu CM, 2011, IEEE T BIOMED CIRC S, V5, P83, DOI 10.1109/TBCAS.2010.2077636
+   KWOK KE, 1995, IEEE T BIO-MED ENG, V42, P79, DOI 10.1109/10.362915
+   Simakshi O, 2007, J IEEE T BIOMED ENG, V86, P836
+   Trajanoski Z, 1997, J COMPUT METH PROG B, V58, P311
+   Uemura K, 2006, J APPL PHYSIOL, V100, P1278, DOI 10.1152/japplphysiol.01206.2005
+   Zhu KY, 2007, J IEEE T BIOMED ENG, V32, P840
+NR 15
+TC 1
+Z9 1
+U1 0
+U2 5
+PU SAGE PUBLICATIONS LTD
+PI LONDON
+PA 1 OLIVERS YARD, 55 CITY ROAD, LONDON EC1Y 1SP, ENGLAND
+SN 0020-2940
+EI 2051-8730
+J9 MEAS CONTROL-UK
+JI Meas. Control
+PD JAN
+PY 2019
+VL 52
+IS 1-2
+BP 65
+EP 71
+DI 10.1177/0020294018819538
+PG 7
+WC Automation & Control Systems; Instruments & Instrumentation
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Automation & Control Systems; Instruments & Instrumentation
+GA HL6KV
+UT WOS:000458843900007
+OA gold
+DA 2025-04-02
+ER
+
+PT C
+AU Sembiring, EK
+   Delyuzar
+   Soekimin
+AF Sembiring, E. K.
+   Delyuzar
+   Soekimin
+BE Baird, K
+   DeJong, M
+   Widodo, D
+   Manosuthi, W
+   Wijaya, L
+   Eyanoer, PC
+   Zein, U
+TI Skin cancer patients profile at faculty of medicine university of North
+   Sumatera pathology anatomy laboratory and Haji Adam Malik general
+   hospital in the year of 2012-2015
+SO 1ST INT CONF ON TROP MED & INFECT DIS FAC OF MED UNIV SUMATERA UTARA IN
+   CONJUNCTION WITH THE 23RD NATL CONGRESS OF THE INDONESIAN SOC OF TROP &
+   INFECT DIS CONSULTANT AND THE 18TH ANNUAL MEETING OF INTERNAL MED DEPT
+   FAC OF MED UNIV SUMATERA UTARA
+SE IOP Conference Series-Earth and Environmental Science
+LA English
+DT Proceedings Paper
+CT 1st International Conference on Tropical Medicine and Infectious
+   Diseases (ICTROMI)
+CY NOV 15-18, 2017
+CL Univ Sumatera Utara, Fac Med, Medan, INDONESIA
+SP Indonesian Soc Trop & Infect Dis Consultant, Univ Sumatera Utara, Fac Med, Dept Internal Med
+HO Univ Sumatera Utara, Fac Med
+AB The most common types of skin cancer found worldwide are basal cell carcinoma, squamous cell carcinoma, and malignant melanoma. In America, about 800,000 people suffer from skin cancer every year and 75% are basal cell carcinoma. According to WHO, around 160,000 people suffer from malignant melanoma every year and 48,000 deaths were reported every year. In Jakarta, in 2000-2009, dr. CiptoMangunkusumo Hospital (RSCM) reported 261 cases of basal cell carcinoma, followed by 69 cases of squamous cell carcinoma and 22 cases of malignant melanoma. This study was descriptive study with retrospective design and consecutive sampling method. Data consisted of age, gender, tumor location, occupation and histopathology subtype which were taken from skin cancer patients' medical record at Faculty of Medicine University of North Sumatera Pathology Anatomy Laboratory and Haji Adam Malik General Hospital Medan in 2012-2015. Data were analyzed using SPSS program and classified based on WHO. From 92 study subjects, squamous cell carcinoma is the most common form of skin cancer which is 59 cases (64.13%), found in 48 women (52.2%), and often found between 45-47 years old (30.4%).
+C1 [Sembiring, E. K.; Delyuzar; Soekimin] Univ Sumatera Utara, Fac Med, Dept Anat Pathol, Medan, Indonesia.
+C3 University of North Sumatra
+RP Delyuzar (corresponding author), Univ Sumatera Utara, Fac Med, Dept Anat Pathol, Medan, Indonesia.
+EM dr_delyuzar@yahoo.com
+RI Delyuzar, Delyuzar/AAU-3349-2020
+CR Aida S D, 2016, EPIDEMIOLOGI KANKER
+   Anwarusy, 2009, TUMOR GANAS KULIT
+   Arisanty R, 2011, PROFIL PENDERITA KEG
+   Bishr A, 2013, CUTANEOUS SQUAMOUS C
+   Erin M, 2013, DIFFERENTIAL EFFECTS
+   Greinert R, 2014, ULTRAVIOLET RAD CANC
+   Juliane H, 2013, HUMAN PAPILLOMA VIRU
+   Mina S, 2013, CUTANEOUS HUMAN PAPI
+NR 8
+TC 0
+Z9 0
+U1 0
+U2 0
+PU IOP PUBLISHING LTD
+PI BRISTOL
+PA DIRAC HOUSE, TEMPLE BACK, BRISTOL BS1 6BE, ENGLAND
+SN 1755-1307
+J9 IOP C SER EARTH ENV
+JI IOP Conf. Ser. Earth Envir. Sci.
+PY 2018
+VL 125
+AR 012133
+DI 10.1088/1755-1315/125/1/012133
+PG 5
+WC Infectious Diseases; Tropical Medicine
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Infectious Diseases; Tropical Medicine
+GA BL1LG
+UT WOS:000447828100133
+OA gold
+DA 2025-04-02
+ER
+
+EF
